@@ -36,7 +36,7 @@ The following steps are followed during annotation:
 3. Annotate the experiment and the libraries
 4. Commit your annotations to GitLab
 
-We are currently focusing on the annotation of bulk RNA-Seq and single cell RNA-Seq expression data.
+We are currently focusing on the annotation of bulk RNA-Seq (here below 'RNA-seq') and single cell RNA-Seq (here below 'scRNA-seq') expression data.
 
 
 ### Finding datasets to annotate
