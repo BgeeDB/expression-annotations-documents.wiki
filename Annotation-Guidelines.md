@@ -147,7 +147,9 @@ For help retrieving data from GEO, see [here](https://stat.ethz.ch/pipermail/bio
 
 # General guidelines for expression data annotation
 
-> TIP: during the annotation process (to do using Open office calc or LibreOffice), open also the annotation file (RNASeqLibrary.tsv or scRNASeqLibrary.tsv) in a 'read-only' excel file and see how previous similar annotations have been done
+> TIP: when you work on the annotation file (open via Open office calc (Windows) or Libre Office (Mac)), 
+the fact of also opening in 'read-only mode' the dedicated annotation file (RNASeqLibrary.tsv or FL/TB-scRNASeqLibrary.tsv) helps to see how previous similar annotations have been done, thanks to the filter options
+
 
 ## Table format for expression data annotation
 
