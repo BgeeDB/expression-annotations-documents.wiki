@@ -41,18 +41,21 @@ We are currently focusing on the annotation of bulk RNA-Seq (here below 'RNA-seq
 
 ### Finding datasets to annotate
 
-We use a Python script to find new experiments and libraries that have not yet been annotated. You can find the scripts in [https://gitlab.sib.swiss/Bgee/scRNA-Seq/-/tree/main/scripts](https://gitlab.sib.swiss/Bgee/scRNA-Seq/-/tree/main/scripts). There is also an R script to retrieve experiments for bulk RNA-Seq in [https://gitlab.sib.swiss/Bgee/expression-annotations/-/tree/develop/RNA_Seq/utils](https://gitlab.sib.swiss/Bgee/expression-annotations/-/tree/develop/RNA_Seq/utils). See the script README files for documentation, instructions and examples. 
+In order to help retrieving and maintaining updated the set of experiments to annotate in Bgee, we have developed Python scripts.
+These scripts allow to retrieve datasets and/or automatically pre-fill the annotation files.
+You can find the scripts in [https://gitlab.sib.swiss/Bgee/scRNA-Seq/-/tree/main/scripts](https://gitlab.sib.swiss/Bgee/scRNA-Seq/-/tree/main/scripts). See the script README files for documentation, instructions and examples. 
 
-Papers with potential datasets to annotate can also be found on the slack #datasets_to_annotate channel.
+There is also an in-house developed R script to retrieve experiments for bulk RNA-Seq in [https://gitlab.sib.swiss/Bgee/expression-annotations/-/tree/develop/RNA_Seq/utils](https://gitlab.sib.swiss/Bgee/expression-annotations/-/tree/develop/RNA_Seq/utils). 
+
+Papers with potential datasets to annotate can also be found on the dedicated slack channel, #datasets_to_annotate.
 
 ### Control normality criteria and technologies
 
 * Before annotation, for each experiment check that there are samples with "**normal**" conditions (no knock-out or mutation, no cancer, no treatment...). See below for what we consider currently as [normality](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#normality-criteria-and-accepted-technologies) and the list of accepted technologies.
 
-Always try to find the paper that corresponds to each experiment. Often important information is missing from the SRA that can be found in the "Methods" section of the article. Sometimes it is only possible to tell that an experiment does not fulfill the normality criteria by reading the detailed protocol. This is especially important when annotating scRNA-Seq experiments. See the section below: [Retrieve papers with expression data](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#retrieve-papers-with-expression-data).
+Always try to find the paper that corresponds to each experiment. Often important information is missing from the SRA that can be found in the "Methods" section of the article. Sometimes it is only possible to tell that an experiment does not fulfill the normality criteria by reading the detailed protocol and checking the supplemental files. This is especially important when annotating scRNA-Seq experiments. See the section below: [Retrieve papers with expression data](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#retrieve-papers-with-expression-data).
 
-BE CAREFUL: what is called control does not always correspond to "**normal**" conditions (heterozygotes, floxed mice, vehicle (PBS, saline, oil...) treated, untreated mutant, sham operated, GFP-expressing...)
-
+BE CAREFUL: what is called control does not always correspond to "**normal**" conditions (heterozygotes, floxed mice, vehicle (PBS, saline, oil...) treated, untreated mutant, sham operated, GFP-expressing...). 
 
 # Manual annotation of expression data
 
