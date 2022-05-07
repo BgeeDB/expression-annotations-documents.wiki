@@ -1,12 +1,12 @@
 # Contents
-* [Introduction](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#introduction)
-* [Manual annotation of expression data](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#manual-annotation-of-expression-data)
-* [Anatomical structures annotation](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#anatomical-structures-annotation)
-* [Developmental stages annotation](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#developmental-stages-annotation)
-* [Normality criteria and accepted technologies](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#normality-criteria-and-accepted-technologies)
-* [Strain annotation and strain harmonization](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#strain-annotation-and-strain-harmonization)
-* [Technical tips](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#technical-tips)
-* [Miscellaneous](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#miscellaneous)
+* [Introduction](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#introduction)
+* [Manual annotation of expression data](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#manual-annotation-of-expression-data)
+* [Anatomical structures annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#anatomical-structures-annotation)
+* [Developmental stages annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#developmental-stages-annotation)
+* [Normality criteria and accepted technologies](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#normality-criteria-and-accepted-technologies)
+* [Strain annotation and strain harmonization](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#strain-annotation-and-strain-harmonization)
+* [Technical tips](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#technical-tips)
+* [Miscellaneous](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#miscellaneous)
 
 
 # Expression data annotation
@@ -51,9 +51,9 @@ Papers with potential datasets to annotate can also be found on the dedicated sl
 
 ### Control normality criteria and technologies
 
-* Before annotation, for each experiment check that there are samples with "**normal**" conditions (no knock-out or mutation, no cancer, no treatment...). See below for what we consider currently as [normality](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#normality-criteria-and-accepted-technologies) and the list of accepted technologies.
+* Before annotation, for each experiment check that there are samples with "**normal**" conditions (no knock-out or mutation, no cancer, no treatment...). See below for what we consider currently as [normality](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#normality-criteria-and-accepted-technologies) and the list of accepted technologies.
 
-Always try to find the paper that corresponds to each experiment. Often important information is missing from the SRA that can be found in the "Methods" section of the article. Sometimes it is only possible to tell that an experiment does not fulfill the normality criteria by reading the detailed protocol and checking the supplemental files. This is especially important when annotating scRNA-Seq experiments. See the section below: [Retrieve papers with expression data](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#retrieve-papers-with-expression-data).
+Always try to find the paper that corresponds to each experiment. Often important information is missing from the SRA that can be found in the "Methods" section of the article. Sometimes it is only possible to tell that an experiment does not fulfill the normality criteria by reading the detailed protocol and checking the supplemental files. This is especially important when annotating scRNA-Seq experiments. See the section below: [Retrieve papers with expression data](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#retrieve-papers-with-expression-data).
 
 BE CAREFUL: what is called control does not always correspond to "**normal**" conditions (heterozygotes, floxed mice, vehicle (PBS, saline, oil...) treated, untreated mutant, sham operated, GFP-expressing...). 
 
@@ -63,7 +63,7 @@ In this section we give an overview of the files used for annotation and the way
 
 ## Annotation files
 
-> Important: Annotation files should be opened in OpenOffice calc or LibreOffice and not Microsoft Excel. Using Excel may lead to incorrect data formatting and data loss. See the ["Technical tips"](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#technical-tips) section for instructions on how to correctly open files with these programs.
+> Important: Annotation files should be opened in OpenOffice calc or LibreOffice and not Microsoft Excel. Using Excel may lead to incorrect data formatting and data loss. See the ["Technical tips"](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#technical-tips) section for instructions on how to correctly open files with these programs.
 
 ### RNA-seq data
 
@@ -192,8 +192,8 @@ Manual annotation of the samples (add new lines for new samples):
 * **experimentId** with the experiment ID (first column of RNASeqExperiment.tsv file)
 * **platform**
 * **~~organId and organName with the organ ID and the organ name from the anatomical ontology~~**. ---> obsolete since annotating on Uberon
-* **UberonId** and **UberonName** with the Uberon id and the Uberon name for the anatomical structure _(see following section on [anatomical structure annotation](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#anatomical-structures-annotation))_
-* **stageId** and **stageName** with the stage ID and the stage name from the developmental stage ontologies _(see below the section about [developmental stage annotation](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#developmental-stages-annotation))_. Be sure that the organ ID exists at the annotated stage. When a species does not have a dedicated developmental stage ontology, we report the developmental stages directly by the metastages of UBERON used by Bgee, see here top of the page: \
+* **UberonId** and **UberonName** with the Uberon id and the Uberon name for the anatomical structure _(see following section on [anatomical structure annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#anatomical-structures-annotation))_
+* **stageId** and **stageName** with the stage ID and the stage name from the developmental stage ontologies _(see below the section about [developmental stage annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#developmental-stages-annotation))_. Be sure that the organ ID exists at the annotated stage. When a species does not have a dedicated developmental stage ontology, we report the developmental stages directly by the metastages of UBERON used by Bgee, see here top of the page: \
 [https://github.com/obophenotype/developmental-stage-ontologies/blob/master/external/bgee/report.md](https://github.com/obophenotype/developmental-stage-ontologies/blob/master/external/bgee/report.md) \
 This page only reports the species currently present into Bgee. If a species is not yet into Bgee, please annotate with an Uberon metastages, and when this species will be integrated into Bgee, its taxon id will appear in this page. To be sure a species can have a particular stage, such as for example 'UBERON:0000070 pupal stage', you can check the most closest taxon id ('dog' will not have a pupal stage, while 'Chlorops oryzae' will have)
 * **infoOrgan** describe how the organ info is reported from the source (simply report the original info available, can be a copy/paste)
@@ -247,7 +247,7 @@ It can be:
         Examples: the source doesn't precise anything.
 
 * **sex** is for the sex of the animal the sample was taken from. It can be M (male), F (female), NA (not available, unknown), mixed (both male and female).
-* **strain** is for the strain of the animal the sample was taken from (_see below, [strain annotation and harmonization section](https://gitlab.sib.swiss/Bgee/expression-annotations/-/wikis/Guidelines-for-annotators#strain-annotation-and-strain-harmonization)_ procedure).
+* **strain** is for the strain of the animal the sample was taken from (_see below, [strain annotation and harmonization section](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#strain-annotation-and-strain-harmonization)_ procedure).
 * **speciesID** for the taxon such as reported from [NCBI Taxonomy database](https://www.ncbi.nlm.nih.gov/taxonomy)
 * **comment** is for comments (free text). Anything special about the annotation of the experiment should be written there. Comments such as: lactating or pregnant female...
 * **annotatorID** is for the first two letters of the first name and the first letter of the surname of the person that annotated the sample. Don't forget to change this if you modify the annotation!
@@ -528,7 +528,7 @@ For request on WBls (C.elegans) you can try contacting here:
 
 In some cases we had to make a choice whether including or not an experiment. Here are some choices we have made, to serve as a guide if the same cases appear again:
 
-Note that depending on the data type (Affy, RNA-seq, scRNA-seq), these criteria are more or less stringently considered (Yes/No), due to data availability (RNA-seq data are rare on some model organism).
+Note that depending on the data type (Affy, RNA-seq, scRNA-seq), these criteria are more or less stringently considered (Yes/No), due to data availability (RNA-seq data are rare on some model organisms).
 
 For GTEx RNAseq data, see [this document](https://docs.google.com/document/d/1IuNu3WGTSIhXnJffP_yo7lK2abSgxZQDPJgG1SYF5vI/edit) for cleaning process (for example, we excluded libraries from human with BMI greater than 35, that means, we excluded morbidly obese people but included 'normal' obese people)
 
@@ -1018,7 +1018,7 @@ Rabbit:
 * LibreOffice on Mac or Linux
 * You can use OpenOffice calc on Windows
 
-### Settings: 
+### Settings 
 
 * Select and open your file
 * Encoding - character set: UTF-8/Unicode
@@ -1035,7 +1035,7 @@ Rabbit:
 * Navigate to the appropriate folder
 * Select your files
 * Open the drop-down menu on the right, next to the file name
-* Choose the Text CSV option (your files are still selected even if they do not appear in the viewer window)
+* Choose the "Text CSV" option (your files are still selected even if they do not appear in the viewer window)
 * Select Open and choose the settings described above
 
 
