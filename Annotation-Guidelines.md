@@ -118,17 +118,17 @@ We annotate single-cell RNA-seq in a similar way we do annotate 'bullk' RNA-seq,
 ###### scRNASeqExperiment.tsv
 
 ###### scRNASeqFLLibrary.tsv or scRNASeqTBLibrary.tsv
-For full-length scRNA-Seq and target-based scRNA-Seq respectively
+For full-length scRNA-Seq and target-based scRNA-Seq respectively.
 
 ###### scRNASeq_barcode__ExpID_.tsv
 
-this file reports barcode information for 10X Genomics single cell RNA sequencing experiments, [here](file:///C:\download\attachments\20840800\scRNASeq%20reannotation.one%3fversion=1&modificationDate=1609795414000&api=v2) some further information.
+This file reports barcode information for 10X Genomics single cell RNA sequencing experiments, [here](https://support.10xgenomics.com/single-cell-gene-expression/overview/doc/getting-started-single-cell-gene-expression-with-feature-barcoding-technology) some further information.
 As this file is usually very big, we manage a file by experiment.
 
 
 ###### scRNASeq_markers_10X.tsv
 
-this file was initially created to help validating the cell type annotation after clustering.
+This file was initially created to help validating the cell type annotation after clustering.
 
 
 ###### scRNASeqLibrary_not_included.tsv
