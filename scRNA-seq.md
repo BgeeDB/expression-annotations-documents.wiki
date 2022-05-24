@@ -6,7 +6,8 @@ scRNA-seq allows to access the transcriptome heterogeneity at cell levels, descr
 
 https://www.nature.com/articles/s41368-021-00146-0
 
-There are many protocols to generate scRNA-seq libraries, but all follow the same workflow:
+There are many protocols to generate scRNA-seq libraries, but all follow the same [workflow](https://www.nature.com/articles/s41587-020-00744-z/figures/1):
+
 
 * cell isolation
 
