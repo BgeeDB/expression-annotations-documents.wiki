@@ -14,3 +14,21 @@ There are many protocols to generate scRNA-seq libraries, but all follow the sam
 
 * sequencing
 
+# scRNA-seq annotation
+
+We started with full-lenght (FL) scRNA-seq annotation, because the library preparation is closely related to the one for bulk RNA-seq.
+But many interesting datasets are generated from target-based (TB) scRNA-seq, and we adapted our annotation process to capture this type of scRNA-seq too.
+
+## FLRNA-seq
+
+### currently accepted protocols
+ * Smart-seq
+
+ * Smart-seq2
+
+## TBRNA-seq
+
+### currently accepted protocols
+
+ * 10X Genomics
+
