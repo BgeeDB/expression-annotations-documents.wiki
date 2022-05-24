@@ -131,7 +131,7 @@ for a detailled description of the columns, see [section below](https://github.c
 #### scRNASeqFLLibrary.tsv or scRNASeqTBLibrary.tsv
 For full-length scRNA-Seq and target-based scRNA-Seq respectively.
 
-#### scRNASeq_barcode__ExpID_.tsv
+#### scRNASeq_barcode_*ExpID*.tsv
 
 This file reports barcode information for 10X Genomics single cell RNA sequencing experiments, [here](https://support.10xgenomics.com/single-cell-gene-expression/overview/doc/getting-started-single-cell-gene-expression-with-feature-barcoding-technology) some further information.
 As this file is usually very big, we manage a file by experiment.
