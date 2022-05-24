@@ -1,4 +1,4 @@
-Dedicated page for scRNA-seq annotation of expression data.
+Dedicated page for scRNA-seq expression data annotation.
 
 # Introduction
 
