@@ -59,7 +59,8 @@ BE CAREFUL: what is called control does not always correspond to "**normal**" co
 
 # Manual annotation of expression data
 
-In this section we give an overview of the files used for annotation and the way annotation fields are filled when annotating an experiment. Detailed instructions and tips for the annotation of anatomical structures and developmental stages are given in the sections below.
+In this section we give an overview of the files used for annotation and the way annotation fields are filled when annotating an experiment.
+There are scripts to automatically help pre-filling the annotation file, see https://gitlab.sib.swiss/Bgee/scRNA-Seq/-/tree/main/scripts. See the script README files for documentation, instructions and examples. Detailed instructions and tips for the annotation of anatomical structures and developmental stages are given in the sections below.
 
 ## Annotation files
 
@@ -119,21 +120,30 @@ We annotate single-cell RNA-seq in a similar way we do annotate 'bullk' RNA-seq,
 ###### scRNASeqFLLibrary.tsv or scRNASeqTBLibrary.tsv
 For full-length scRNA-Seq and target-based scRNA-Seq respectively
 
-###### scRNASeq_barcode.tsv
+###### scRNASeq_barcode__ExpID_.tsv
 
-this file reports barcode information for 10X Genomics single cell RNA sequencing experiments, [here](file:///C:\download\attachments\20840800\scRNASeq%20reannotation.one%3fversion=1&modificationDate=1609795414000&api=v2) some further information 
+this file reports barcode information for 10X Genomics single cell RNA sequencing experiments, [here](file:///C:\download\attachments\20840800\scRNASeq%20reannotation.one%3fversion=1&modificationDate=1609795414000&api=v2) some further information.
+As this file is usually very big, we manage a file by experiment.
 
 
 ###### scRNASeq_markers_10X.tsv
 
+this file was initially created to help validating the cell type annotation after clustering.
+
 
 ###### scRNASeqLibrary_not_included.tsv
 
+the file to put libraries not included (so far) with a comment to explain the reason.
+
+
+###### scRNASeqExperiment_worm.tsv
+
+the file to report the annotated scRNA-seq datasets from C.elegans
+
 
 ###### scRNASeqLibrary_worm.tsv
 
-
-###### scRNASeqLibrary_worm.tsv
+the file where the scRNA-seq libraries from C.elegans are annotated
 
 
 ## Affymetrix data
