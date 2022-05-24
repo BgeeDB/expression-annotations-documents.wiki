@@ -17,7 +17,7 @@ There are many protocols to generate scRNA-seq libraries, but all follow the sam
 
 # scRNA-seq annotation
 
-We started with full-lenght (FL) scRNA-seq annotation, because the library preparation is closely related to the one for bulk RNA-seq.
+We started with full-length (FL) scRNA-seq annotation, because the library preparation is closely related to the one for bulk RNA-seq.
 But many interesting datasets are generated from target-based (TB) scRNA-seq, and we adapted our annotation process to capture this type of scRNA-seq too.
 ## cell isolation
 This step is crucial to follow the general bgee rules of normality. 
