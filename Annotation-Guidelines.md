@@ -1,5 +1,8 @@
 # Contents
-* [Introduction](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#introduction)
+* [Introduction](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Introduction)
+* [Annotation process](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Annotation-process)
+  * [Finding datasets to annotate](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Finding-datasets-to-annotate)
+  * [Control normality criteria and technologies](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#FControl-normality-criteria-and-technologies)
 * [Manual annotation of expression data](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#manual-annotation-of-expression-data)
 * [Anatomical structures annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#anatomical-structures-annotation)
 * [Developmental stages annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#developmental-stages-annotation)
@@ -26,7 +29,7 @@ The repository for annotation files is on the Gitlab:
 
 [https://gitlab.sib.swiss/Bgee/expression-annotations/-/tree/develop](https://gitlab.sib.swiss/Bgee/expression-annotations/-/tree/develop)
 
-## Annotation process
+# Annotation process
 
 Expression datasets are called "Experiments". Experiments are identified by an SR**P**id (alternatively ER**P**id or DR**P**id) in the [SRA](https://www.ncbi.nlm.nih.gov/sra) (e.g. [SRP308378](https://trace.ncbi.nlm.nih.gov/Traces/sra/?study=SRP308378)). Each experiment has one or more libraries, identified by their unique SR**X**id (e.g. [SRX10176227](https://www.ncbi.nlm.nih.gov/sra/SRX10176227)). Caution: In the SRA, experiments are referred to as "studies" and libraries as "experiments".
 
