@@ -67,14 +67,11 @@ BE CAREFUL: what is called control does not always correspond to "**normal**" co
 In this section we give an overview of the files used for annotation and the way annotation fields are filled when annotating an experiment.
 There are scripts to automatically help pre-filling the annotation file, see https://gitlab.sib.swiss/Bgee/scRNA-Seq/-/tree/main/scripts. See the script README files for documentation, instructions and examples. Detailed instructions and tips for the annotation of anatomical structures and developmental stages are given in the sections below.
 
-## Annotation files
+## RNA-seq data
 
-> Important: Annotation files should be opened in OpenOffice calc or LibreOffice and not Microsoft Excel. Using Excel may lead to incorrect data formatting and data loss. See the ["Technical tips"](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#technical-tips) section for instructions on how to correctly open files with these programs.
-
-### RNA-seq data
-
+Datasets generated from pooled cell populations or tissue sections, known as 'bulk' RNA-seq.
 The source repository by default is [SRA](https://www.ncbi.nlm.nih.gov/sra), and the accepted libraries are described in this issue: \
-[https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/29](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/29)
+[https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/29](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/29).
 
 To understand the fields available in SRA library description, please look at [https://www.ncbi.nlm.nih.gov/snp/docs/submission/hts_submission_formatting_intro_meta_formatting/](https://www.ncbi.nlm.nih.gov/snp/docs/submission/hts_submission_formatting_intro_meta_formatting/)
 
@@ -91,62 +88,70 @@ from this page, you can go the 'SRA Run Selector' page set by clicking on 'Runs'
 [https://trace.ncbi.nlm.nih.gov/Traces/study/?acc=SRP000001](https://trace.ncbi.nlm.nih.gov/Traces/study/?acc=SRP000001)
 
 
-##### RNA-seq files description:
+### RNA-seq files used in annotation:
+
+for a detailled description of the columns, see [section below](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Table-format-for-expression-data-annotation)
 
 
-###### RNASeqExperiment,tsv
+#### RNASeqExperiment,tsv
 
 This file lists the experiments (= SRA study) annotated in Bgee annotation files for all species but C.elegans (worm), see 'RNASeqExperiment_worm.tsv' instead.
 
 
-###### RNASeqLibrary.tsv
+#### RNASeqLibrary.tsv
 
 This file report the annotation of the libraries (= SRA experiments) annotated in Bgee with mapping to Uberon and developmental stage ontologies, for all species but C.elegans (worm), see 'RNASeqLibrary_worm.tsv' instead
 
 
-###### RNASeqLibrary_not_included.tsv
+#### RNASeqLibrary_not_included.tsv
 
 We use 'RNASeqLibrary_not_included.tsv' to list experiments (for all species but C.elegans) not to include into Bgee. In this file are listed experiments not yet annotated, means, they are _a priori_ (see our RNA-seq filters procedure) not compatible experiments. If an annotated experiment should be discarded because detected as not compatible AFTER annotations done, it is commented (#) in the annotation files directly.
 
 
-###### RNASeqLibrary_worm_exclusion.tsv
+#### RNASeqLibrary_worm_exclusion.tsv
 
 For C.elegans ('worm') data, we do not discard/comment libraries in the annotation file, but report them in the 'RNASeqLibrary_worm_exclusion.tsv'. We do that because presumably we should receive annotations done by WormBase and we are more stringent than they are, so we reject some experiments, and those Bgee rejected experiments could be again present in further release from WormBase. So we avoid to re-do this Bgee stringent selection once again.
 
 ('exclusion' versus 'not_included', means, 'already annotated but finally rejected', versus 'not to annotate')
 
 
-### scRNA-seq data
+## scRNA-seq data
 
-We annotate single-cell RNA-seq in a similar way we do annotate 'bullk' RNA-seq, means via SRA repository, but we have different .tsv files:
+Datasets generated from single cell, either as full-length (FL) sequencing, or as droplet-based/target-based (TB) sequencing.
+The annotation of single-cell RNA-seq expression data is done in a similar way we do annotate 'bullk' RNA-seq, but involved additional files and protocol description to report.
+See dedicated page for single-cell RNA-seq
 
-###### scRNASeqExperiment.tsv
+### scRNA-seq files used in annotation:
 
-###### scRNASeqFLLibrary.tsv or scRNASeqTBLibrary.tsv
+for a detailled description of the columns, see [section below](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Table-format-for-expression-data-annotation)
+
+#### scRNASeqExperiment.tsv
+
+#### scRNASeqFLLibrary.tsv or scRNASeqTBLibrary.tsv
 For full-length scRNA-Seq and target-based scRNA-Seq respectively.
 
-###### scRNASeq_barcode__ExpID_.tsv
+#### scRNASeq_barcode__ExpID_.tsv
 
 This file reports barcode information for 10X Genomics single cell RNA sequencing experiments, [here](https://support.10xgenomics.com/single-cell-gene-expression/overview/doc/getting-started-single-cell-gene-expression-with-feature-barcoding-technology) some further information.
 As this file is usually very big, we manage a file by experiment.
 
 
-###### scRNASeq_markers_10X.tsv
+#### scRNASeq_markers_10X.tsv
 
 This file was initially created to help validating the cell type annotation after clustering.
 
 
-###### scRNASeqLibrary_not_included.tsv
+#### scRNASeqLibrary_not_included.tsv
 
 the file to put libraries not included (so far) with a comment to explain the reason.
 
 
-###### scRNASeqExperiment_worm.tsv
+#### scRNASeqExperiment_worm.tsv
 
 the file to report the annotated scRNA-seq datasets from C.elegans
 
 
-###### scRNASeqLibrary_worm.tsv
+#### scRNASeqLibrary_worm.tsv
 
 the file where the scRNA-seq libraries from C.elegans are annotated
 
@@ -169,6 +174,9 @@ the fact of also opening in 'read-only mode' the dedicated annotation file (RNAS
 ## Table format for expression data annotation
 
 below the description of each annotation file for RNA-seq data (and scRNA-seq data in a similar but still in progress way)
+
+> Important: Annotation files should be opened in OpenOffice calc or LibreOffice and not Microsoft Excel. Using Excel may lead to incorrect data formatting and data loss. See the ["Technical tips"](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#technical-tips) section for instructions on how to correctly open files with these programs.
+
 
 
 #### RNASeqExperiment.tsv
