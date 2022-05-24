@@ -119,7 +119,8 @@ For C.elegans ('worm') data, we do not discard/comment libraries in the annotati
 
 Datasets generated from single cell, either as full-length (FL) sequencing, or as droplet-based/target-based (TB) sequencing.
 The annotation of single-cell RNA-seq expression data is done in a similar way we do annotate 'bullk' RNA-seq, but involved additional files and protocol description to report.
-See dedicated page for single-cell RNA-seq
+
+See the dedicated page for single-cell RNA-seq [here](https://github.com/BgeeDB/expression-annotations/wiki/scRNA-seq)
 
 ### scRNA-seq files used in annotation:
 
