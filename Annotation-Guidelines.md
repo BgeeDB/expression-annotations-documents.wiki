@@ -5,7 +5,7 @@
   * [Control normality criteria and technologies](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#FControl-normality-criteria-and-technologies)
 * [Manual annotation of expression data](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Manual-annotation-of-expression-data)
   * [RNA-seq data](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#RNA-seq-data)
-  * [scRNA-seq data](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#RNA-seq-data)
+  * [scRNA-seq data](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#scRNA-seq-data)
 * [Anatomical structures annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#anatomical-structures-annotation)
 * [Developmental stages annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#developmental-stages-annotation)
 * [Normality criteria and accepted technologies](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#normality-criteria-and-accepted-technologies)
