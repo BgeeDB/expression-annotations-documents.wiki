@@ -50,5 +50,9 @@ A clustering information may be associated to target-based experiment and allow 
 
 ### currently accepted protocols
 
- * 10X Genomics
+ * 10X Genomics: it exists different version that we report in file scRNASeqTBLibrary.tsv, column AE 'whiteList' (so far only 'whiteList' = v2 is accepted (?))
+
+ * CEL-seq2
+
+ * Drop-seq
 
