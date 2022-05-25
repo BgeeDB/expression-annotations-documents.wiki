@@ -21,10 +21,12 @@ We started with full-length (FL) scRNA-seq annotation, because the library prepa
 But many interesting datasets are generated from target-based (TB) scRNA-seq, and we adapted our annotation process to capture this type of scRNA-seq too.
 ## cell isolation
 This step is crucial to follow the general bgee rules of normality. 
-* We do not accept cells from culture or cell lines. 
+
 * The ideal isolation protocol is FACS or any flow cytometry protocols that isolate cells from tissues, rather in a mechanical way.
-* We do not accept CRE-inducible protocols that involve injection of inducers such as tamoxifen to activate reporter genes.
-* We do accept transgenic cells with GFP reporter
+* We do accept transgenic cells with constitutive reporter genes (e.g. GFP, YFP, dtTomato) if big gain of interesting samples
+
+> * We do not accept induction lines: CRE-inducible protocols that involve injection of inducers such as tamoxifen to activate reporter genes are rejected
+> * We do not accept cells from culture or cell lines. 
 
 
 As part of the improvement of our annotation process, we report 'genotype' in the FL and TB annotation files in addition to the strain information.
