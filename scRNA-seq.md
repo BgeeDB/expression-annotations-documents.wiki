@@ -33,7 +33,7 @@ As part of the improvement of our annotation process, we report 'genotype' in th
 
 ## scRNASeqFL (full-length scRNA-seq)
 
-Full-length RNA-seq libraries are single-cell libraries that each contains a unique cell type. The cell type is either know a priori, or can be defined more precisely a posteriori by clustering.
+Full-length scRNA-seq libraries are single-cell libraries that each contains a unique cell type. The cell type is either know a priori, or can be defined more precisely a posteriori by clustering.
 
 ### currently accepted protocols
  * Smart-seq
@@ -42,7 +42,7 @@ Full-length RNA-seq libraries are single-cell libraries that each contains a uni
 
 ## scRNASeqTB (target-based scRNA-seq)
 
-Target-based RNA-seq libraries are single-cell libraries that each contains more than a cell type, and to report and further annotate each cell types, it is necessary to have **barcodes**/UMI linked to each individual cells. See [here](https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/scrna-umis/tutorial.html) detailed information about barcodes.
+Target-based scRNA-seq libraries are single-cell libraries that each contains more than a cell type, and to report and further annotate each cell types, it is necessary to have **barcodes**/UMI linked to each individual cells. See [here](https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/scrna-umis/tutorial.html) detailed information about barcodes.
 
 It may happen that the same barcode reports different cell types in the same experiment: such case is normal, as the number of available barcodes is somehow limited. However inside a library, each barcode has to be unique to a cell type.
 
