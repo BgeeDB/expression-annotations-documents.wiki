@@ -31,7 +31,7 @@ This step is crucial to follow the general bgee rules of normality.
 
 As part of the improvement of our annotation process, we report 'genotype' in the FL and TB annotation files in addition to the strain information.
 
-## FLRNA-seq (full-length RNA-seq)
+## scRNASeqFL (full-length scRNA-seq)
 
 Full-length RNA-seq libraries are single-cell libraries that each contains a unique cell type. The cell type is either know a priori, or can be defined more precisely a posteriori by clustering.
 
@@ -40,7 +40,7 @@ Full-length RNA-seq libraries are single-cell libraries that each contains a uni
 
  * Smart-seq2
 
-## TBRNA-seq (target-based RNA-seq)
+## scRNASeqTB (target-based scRNA-seq)
 
 Target-based RNA-seq libraries are single-cell libraries that each contains more than a cell type, and to report and further annotate each cell types, it is necessary to have **barcodes**/UMI linked to each individual cells. See [here](https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/scrna-umis/tutorial.html) detailed information about barcodes.
 
