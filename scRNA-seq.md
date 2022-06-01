@@ -40,6 +40,44 @@ Full-length scRNA-seq libraries are single-cell libraries that each contains a u
 
  * Smart-seq2
 
+### table format for scRNASeqFLLibrary.tsv file
+
+* libraryId
+* experimentId
+* platform
+* anatId > the identifier used in mapping the anatomical structure, usually UBERON id
+* anatName > the name associated to the _anatID_
+* cellTypeId_abInitio > the identifier used in the mapping of the cell type from column _infoCellType_abInitio_ and provided by the authors before any orignal analysis (clustering) that may allow to precise the cell type (see column _cellTypeId_Cluster_)
+* cellTypeName_abInitio > the name associated to the _cellTypeId_abInitio_
+* markers > this column can report any marker associated to the cell type (usually find in the paper, and associated to the cluster)
+* stageId
+* stageName
+* infoOrgan
+* infoCellType_abInitio
+* infoStage
+* sampleTitle
+* clusterId
+* clusterName
+* cellTypeId_Cluster
+* cellTypeName_Cluster
+* cellTypeAnnotationStatus
+* stageAnnotationStatus
+* stageBiologicalStatus
+* sex
+* strain
+* genotype
+* speciesId
+* comment
+* annotatorId
+* lastModificationDate
+* replicate
+* infoReplicate
+* SRSId
+* tags
+* protocol
+* protocolType
+
+
 ## scRNASeqTB (target-based scRNA-seq)
 
 Target-based scRNA-seq libraries are single-cell libraries that each contains more than a cell type, and to report and further annotate each cell types, it is necessary to have **barcodes**/UMI linked to each individual cells. See [here](https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/scrna-umis/tutorial.html) detailed information about barcodes.
