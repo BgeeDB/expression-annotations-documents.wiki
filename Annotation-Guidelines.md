@@ -124,12 +124,14 @@ See the dedicated page for single-cell RNA-seq [here](https://github.com/BgeeDB/
 
 ### scRNA-seq files used in annotation:
 
-for a detailled description of the columns, see [section below](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Table-format-for-expression-data-annotation)
+for a general description of the columns, see [section below](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Table-format-for-expression-data-annotation)
 
 #### scRNASeqExperiment.tsv
 
 #### scRNASeqFLLibrary.tsv or scRNASeqTBLibrary.tsv
 For full-length scRNA-Seq and target-based scRNA-Seq respectively.
+
+Detailled description of scRNASeqFLLibrary.tsv available [here](https://github.com/BgeeDB/expression-annotations/wiki/scRNA-seq#table-format-for-scrnaseqfllibrarytsv-file)
 
 #### scRNASeq_barcode_*ExpID*.tsv
 
@@ -188,7 +190,7 @@ Column name:
 
 
 
-* **#experimentId**
+* **experimentId**
 * **experimentName**
 * **experimentDescription**
 * **experimentSource**
