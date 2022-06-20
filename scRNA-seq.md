@@ -1,5 +1,7 @@
 Dedicated page for scRNA-seq expression data annotation.
 
+Follow this [link](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines) for general annotation guidelines in Bgee.
+
 # Introduction
 
 scRNA-seq allows to access the transcriptome heterogeneity at cell levels, describing cell types.
