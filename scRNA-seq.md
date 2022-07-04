@@ -24,10 +24,16 @@ There are many protocols to generate scRNA-seq libraries, but all follow the sam
 We started with full-length (FL) scRNA-seq annotation, because the library preparation is closely related to the one for bulk RNA-seq.
 But many interesting datasets are generated from target-based (TB) scRNA-seq, and we adapted our annotation process to capture this type of scRNA-seq too.
 ## cell isolation
-This step is crucial to follow the general bgee rules of normality. 
+This step is crucial to follow the general bgee rules of normality. You will maybe have to reconsider our normality rules for scRNA-seq annotation anyway, s
 
-* The ideal isolation protocol is FACS or any flow cytometry protocols that isolate cells from tissues, rather in a mechanical way.
-* We do accept transgenic cells with constitutive reporter genes (e.g. GFP, YFP, dtTomato) if big gain of interesting samples
+* The ideal isolation protocol is using antibodies staining, then FACS or MACS protocols that isolate cells from tissues, rather in a mechanical way.
+* We may do accept transgenic cells with constitutive reporter genes (e.g. GFP, YFP, dtTomato) if there is a big gain of interesting samples
+
+`Using DNA recombinant technology, scientists combine the Gfp gene to a another gene that produces a protein that they want to study, and then they insert the complex into a cell. If the cell produces the green fluorescence, scientists infer that the cell expresses the target gene as well`
+
+source:https://embryo.asu.edu/pages/green-fluorescent-protein
+* We are discussing about allowing Bgee annotation of transgenic strains with the GAL4/UAS system
+see this [picture](https://andreabrandlab.org/gal-4-system) of Drosophila usual cell staining protocol for cell isolation
 
 > * We do not accept induction lines: CRE-inducible protocols that involve injection of inducers such as tamoxifen to activate reporter genes are rejected
 > * We do not accept cells from culture or cell lines. 
