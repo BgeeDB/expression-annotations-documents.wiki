@@ -24,7 +24,7 @@ There are many protocols to generate scRNA-seq libraries, but all follow the sam
 We started with full-length (FL) scRNA-seq annotation, because the library preparation is closely related to the one for bulk RNA-seq.
 But many interesting datasets are generated from target-based (TB) scRNA-seq, and we adapted our annotation process to capture this type of scRNA-seq too.
 ## cell isolation
-This step is crucial to follow the general bgee rules of normality. _You will maybe have to reconsider our normality rules for scRNA-seq annotation anyway, because many protocols use transgenic strains to facilitate cell isolation._
+This step is crucial to follow the general bgee rules of normality. _You will maybe have to reconsider our normality rules for scRNA-seq annotation anyway, because many protocols use transgenic strains to facilitate cell isolation, even if cellular side effects resulting from GFP expression have been reported, as described in this [paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866891/)_
 
 * The ideal isolation protocol is using antibodies staining, then FACS or MACS protocols that isolate cells from tissues, rather in a mechanical way.
 * We may do accept transgenic cells with constitutive reporter genes (e.g. GFP, YFP, dtTomato) if there is a big gain of interesting samples
