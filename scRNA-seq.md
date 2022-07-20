@@ -24,18 +24,19 @@ There are many protocols to generate scRNA-seq libraries, but all follow the sam
 We started with full-length (FL) scRNA-seq annotation, because the library preparation is closely related to the one for bulk RNA-seq.
 But many interesting datasets are generated from target-based (TB) scRNA-seq, and we adapted our annotation process to capture this type of scRNA-seq too.
 ## cell isolation
-This step is crucial to follow the general bgee rules of normality. _You will maybe have to reconsider our normality rules for scRNA-seq annotation anyway, because many protocols use transgenic strains to facilitate cell isolation, even if cellular side effects resulting from GFP expression have been reported, as described in this [paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866891/)_
+This step is crucial to follow the general bgee rules of normality. As explained below, we had however to reconsider our normality rules for scRNA-seq annotation, because many protocols use transgenic strains to facilitate cell isolation (even if cellular side effects resulting from GFP expression for example have been reported, as described in this [paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866891/)).
 
 * The ideal isolation protocol is using antibodies staining, then FACS or MACS protocols that isolate cells from tissues, rather in a mechanical way.
-* We may do accept transgenic cells with constitutive reporter genes (e.g. GFP, YFP, dtTomato) if there is a big gain of interesting samples
+* We may do accept transgenic cells with constitutive reporter genes (e.g. GFP, YFP, dtTomato) if there is a big gain of interesting samples (see below integrating data from big consortium).
 
 `Using DNA recombinant technology, scientists combine the Gfp gene to a another gene that produces a protein that they want to study, and then they insert the complex into a cell. If the cell produces the green fluorescence, scientists infer that the cell expresses the target gene as well`
 
 source:https://embryo.asu.edu/pages/green-fluorescent-protein
-* We are discussing about allowing Bgee annotation of transgenic strains with the GAL4/UAS system;
-see this [picture](https://andreabrandlab.org/gal-4-system) of Drosophila usual cell staining protocol for cell isolation
+* We aim to follow protocols used by dedicated cell atlas/single-cell expression data consortium, such as the [STAR](https://star-protocols.cell.com/protocols/1669) protocol for 'Isolation and RNA sequencing of single nuclei from Drosophila tissues', used in Fly Cell Atlas, [FCA](https://flycellatlas.org/), but we are still focused on our normality rules, and so we report the genotypes in order to have the possibility of further filtering on genotypes clearly away from the 'wild type' genotype.
+* We may then accept transgenic strains with driver line such as the GAL4/UAS system;
+see this [picture](https://andreabrandlab.org/gal-4-system) of Drosophila usual cell staining protocol for cell isolation.
 
-> * We do not accept induction lines: CRE-inducible protocols that involve injection of inducers such as tamoxifen to activate reporter genes are rejected
+> * We do not accept induction lines: CRE-inducible protocols that involve injection of inducers such as tamoxifen to activate reporter genes are rejected.
 > * We do not accept cells from culture or cell lines. 
 
 
