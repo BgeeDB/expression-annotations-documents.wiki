@@ -857,7 +857,7 @@ For GTEx RNAseq data, see [this document](https://docs.google.com/document/d/1Iu
    </td>
    <td>No/(Yes)
    </td>
-   <td>Not natural strains. We exclude all induction (e.g. tamoxifen) lines for sure, and we exclude constitutive reporter genes (e.g. GFP, YFP) for now, but still option to integrate if big gain of interesting samples (scRNA-seq) (see Slack discussion <a href="https://groupmrr.slack.com/archives/C2GG4D4TD/p1575916258024700">here</a>). Rejected scRNA-seq experiments SRP109266, SRP108034; rejected bulk RNA-seq experiment SRP016132
+   <td>Not natural strains. We exclude all induction lines where an injection is needed (e.g. tamoxifen), but depending on the data type, we accept now (June 2022) constitutive reporter genes (e.g. GFP, YFP) used in interesting/big experiment (see the dedicated wiki for scRNA-seq, and see previous Slack discussion <a href="https://groupmrr.slack.com/archives/C2GG4D4TD/p1575916258024700">here</a>). Accepted scRNA-seq experiments SRP109266, SRP108034; rejected bulk RNA-seq experiment SRP016132
    </td>
    <td><a href="https://trace.ncbi.nlm.nih.gov/Traces/sra/?study=SRP109266">SRP109266</a>, \
 <a href="https://trace.ncbi.nlm.nih.gov/Traces/sra/?study=SRP108034">SRP108034</a>, \
