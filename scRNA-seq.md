@@ -44,7 +44,7 @@ As part of the improvement of our annotation process, we report 'genotype' in th
 
 ## scRNASeqFL (full-length scRNA-seq)
 
-Full-length scRNA-seq libraries are single-cell libraries that each contains a unique cell type. The cell type is either know a priori, or can be defined more precisely a posteriori by clustering.
+Full-length scRNA-seq libraries are single-cell libraries that each contains a unique cell type. The cell type is either known a priori, or can be defined more precisely a posteriori by clustering.
 
 ### currently accepted protocols
  * Smart-seq
@@ -86,7 +86,7 @@ Full-length scRNA-seq libraries are single-cell libraries that each contains a u
 * SRSId
 * tags
 * protocol
-* protocolType
+* protocolType (= Full-length)
 
 
 ## scRNASeqTB (target-based scRNA-seq)
