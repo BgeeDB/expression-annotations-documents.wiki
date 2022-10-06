@@ -961,8 +961,8 @@ We report original information in our annotation files, but there is often discr
 
 
 
-* **strains.txt**   [https://www.uniprot.org/docs/strains](https://www.uniprot.org/docs/strains)
-* **speclist.txt**  [https://www.uniprot.org/docs/speclist](https://www.uniprot.org/docs/speclist)
+* **[strains.txt](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/strains)**
+* **[speclist.txt](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/speclist)**
 
 Procedure: during annotation process, each strain in its original presentation is compared to ‘strains.tx’ file. If there is a perfect match, corresponding to the preferred term in ‘strains.tx’ (means, NOT between square brackets), the original strain is reported as it is. If there is no match, the original strain is reported anyway as it is and the mapping to the corresponding  preferred term is done via our Bgee '[StrainMappingFile.xlsx](https://gitlab.sib.swiss/Bgee/expression-annotations/-/blob/develop/Strains/StrainMappingFile.xlsx)'.
 
@@ -990,6 +990,7 @@ For Drosophila:
 [https://bdsc.indiana.edu/stocks/wt/wild-type.html](https://bdsc.indiana.edu/stocks/wt/wild-type.html)
 
 [https://wiki.flybase.org/wiki/FlyBase:Stocks](https://wiki.flybase.org/wiki/FlyBase:Stocks)
+
 
 For Zebrafish (7955):
 
