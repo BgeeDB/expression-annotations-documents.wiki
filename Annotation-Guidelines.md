@@ -675,7 +675,7 @@ For GTEx RNAseq data, see [this document](https://docs.google.com/document/d/1Iu
    </td>
    <td>Yes
    </td>
-   <td>Part of the natural variability
+   <td>Part of the natural variability, see also the section below [strain annotation and strain harmonization](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#strain-annotation-and-strain-harmonization)
    </td>
    <td>
    </td>
