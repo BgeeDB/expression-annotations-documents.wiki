@@ -964,10 +964,10 @@ We report original information in our annotation files, but there is often discr
 * **[strains.txt](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/strains)**
 * **[speclist.txt](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/speclist)**
 
-Procedure: during annotation process, each strain in its original presentation is compared to ‘strains.tx’ file. If there is a perfect match, corresponding to the preferred term in ‘strains.tx’ (means, NOT between square brackets), the original strain is reported as it is. If there is no match, the original strain is reported anyway as it is and the mapping to the corresponding  preferred term is done via our Bgee '[StrainMappingFile.xlsx](https://gitlab.sib.swiss/Bgee/expression-annotations/-/blob/develop/Strains/StrainMappingFile.xlsx)'.
+Procedure: during annotation process, each strain in its original presentation is compared to ‘strains.tx’ file. We aim to report the preferred term, the one not between square brackets. Be aware, the same strain name is sometimes used for different species: check the species name first. If there is no match between the strain name you have to report and the file 'strains.tx’, simply report the information as it is. We have generated a mapping file to help harmonizing the strain annotation, see '[StrainMappingFile.xlsx](https://gitlab.sib.swiss/Bgee/expression-annotations/-/blob/develop/Strains/StrainMappingFile.xlsx)'.
 
-(It may occur that some genotypes are actually reported in the _strain_ column for some old expression data, because we introduced the _genotype_ column only when starting annotation of single-cell RNA-seq, see the dedicated wiki for scRNA-seq. The 'StrainMappingFile.xlsx'
-may process this genotype information, and for example the Drosophila w1118 will at the end be reported as wild-type, which is commonly accepted in the literature, but anyway the genotype information is still available in the raw annotation file.)
+(It may occur that some genotypes are actually reported in the _strain_ column for old annotated expression data, because we introduced the _genotype_ column only when starting annotation of single-cell RNA-seq, see the dedicated wiki for scRNA-seq. The 'StrainMappingFile.xlsx'
+may process this information too.)
 
 Note that a 'subspecies' (as defined by NCBI Taxonomy ([https://www.ncbi.nlm.nih.gov/taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy))) is reported as strain, with the parent species being the 'speciesId'
 
