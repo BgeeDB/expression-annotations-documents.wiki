@@ -10,7 +10,6 @@
 * [Developmental stages annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#developmental-stages-annotation)
 * [Normality criteria and accepted technologies](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#normality-criteria-and-accepted-technologies)
 * [Strain annotation and strain harmonization](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#strain-annotation-and-strain-harmonization)
-* [Technical tips](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#technical-tips)
 * [Miscellaneous](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#miscellaneous)
 
 
@@ -178,8 +177,7 @@ the fact of also opening in 'read-only mode' the dedicated annotation file (RNAS
 
 below the description of each annotation file for RNA-seq data (and scRNA-seq data in a similar but still in progress way)
 
-> Important: Annotation files should be opened in OpenOffice calc or LibreOffice and not Microsoft Excel. Using Excel may lead to incorrect data formatting and data loss. See the ["Technical tips"](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#technical-tips) section for instructions on how to correctly open files with these programs.
-
+> Important: Annotation files should be opened in OpenOffice calc or LibreOffice and not Microsoft Excel. Using Excel may lead to incorrect data formatting and data loss. 
 
 
 #### RNASeqExperiment.tsv
@@ -1038,35 +1036,6 @@ Rabbit:
 
 [https://arba.net/](https://arba.net/)
 
-
-# Technical tips
-
-## Opening annotation files in .tsv format
-
-### Choosing an application
-
-* LibreOffice on Mac or Linux
-* You can use OpenOffice calc on Windows
-
-### Settings 
-
-* Select and open your file
-* Encoding - character set: UTF-8/Unicode
-* Choose {tab} as field separator
-* The text separator should be "
-* Check the box: quoted field as text
-* Check the preview to confirm the file is openning correctly
-
-### How do I open a txt or tsv file as a spreadsheet in OpenOffice calc?
-
-* Open the OpenOffice app
-* Select the spreadsheet option
-* File > Open
-* Navigate to the appropriate folder
-* Select your files
-* Open the drop-down menu on the right, next to the file name
-* Choose the "Text CSV" option (your files are still selected even if they do not appear in the viewer window)
-* Select Open and choose the settings described above
 
 
 
