@@ -99,7 +99,7 @@ A clustering information may be associated to target-based experiment and allow 
 
 ### currently accepted protocols
 
- * 10X Genomics: it exists different version that we report in file scRNASeqTBLibrary.tsv, column AE 'whiteList' (so far only 'whiteList' = v2 or v3 are reported)
+ * 10X Genomics: it exists different version that we report in file scRNASeqTBLibrary.tsv, column AE 'whiteList' (so far only 'whiteList' = v2 or v3 are reported, for explanations about whiteList and difference between v2 and v3 see [here](https://teichlab.github.io/scg_lib_structs/methods_html/10xChromium3.html))
 
  * CEL-seq2
 
