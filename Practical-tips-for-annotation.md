@@ -1,6 +1,6 @@
 # Contents
 
-This is a brief overview of the curation job at Bgee, done by a student assistant, reporting the issues she faced on when starting biocuration, and tips she provides for a beginner. Let consider this page as a quick-start guidelines of Bgee annotation. For full information, please refer to the [Annotation Guideline](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines), and to the dedicated page for [single-cell RNAseq annotation](https://github.com/BgeeDB/expression-annotations/wiki/scRNA-seq).
+This is a brief overview of the curation job at Bgee, done by a student assistant, reporting the issues she faced when starting biocuration, and tips she provides for a beginner. Let consider this page as a quick-start guidelines of Bgee annotation. For full information, please refer to the [Annotation Guideline](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines), and to the dedicated page for [single-cell RNAseq annotation](https://github.com/BgeeDB/expression-annotations/wiki/scRNA-seq).
 
 * [Practical Tips](https://github.com/BgeeDB/expression-annotations/wiki/practical-tips-for-annotation#practical-tips)
   * [Before annotation](https://github.com/BgeeDB/expression-annotations/wiki/practical-tips-for-annotation#before-annotation)
