@@ -51,7 +51,7 @@ You can find the scripts in [https://gitlab.sib.swiss/Bgee/scRNA-Seq/-/tree/main
 
 There is also an in-house developed R script to retrieve experiments for bulk RNA-Seq in [https://gitlab.sib.swiss/Bgee/expression-annotations/-/tree/develop/RNA_Seq/utils](https://gitlab.sib.swiss/Bgee/expression-annotations/-/tree/develop/RNA_Seq/utils). 
 
-Papers with potential datasets to annotate can also be found on the dedicated slack channel, #datasets_to_annotate (restricted access), or listed in our [github issue 90](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/90) for bulk RNA-seq, and in [issue 68](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/68) for scRNA-seq (restricted access).
+Papers with potential datasets to annotate can also be found on slack channels (restricted access), #datasets_to_annotate , and #evolexpress, or listed in our [github issue 90](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/90) for bulk RNA-seq, and in [issue 68](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/68) for scRNA-seq (restricted access).
 
 ### Control normality criteria and technologies
 
