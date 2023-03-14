@@ -193,8 +193,8 @@ Column name:
 * **experimentDescription**
 * **experimentSource** mostly SRA, but can be GEO as well
 * **experimentStatus** can be "total" (all the samples were annotated) or "partial" (only some samples were annotated)
-* **comment** any information you consider usefull, was used until recently to report experiment alias
-* **tags** for tagging a big project or consortium, such as FAANG, PhyloFish, etc.
+* **comment** any information you consider useful, the script reports experiment alias and PMID
+* **projectTags** for tagging a big project or consortium, such as FAANG, PhyloFish, etc.
 
 
 
