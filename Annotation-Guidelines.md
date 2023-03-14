@@ -182,7 +182,7 @@ below the description of each annotation file for RNA-seq data (and scRNA-seq da
 
 #### RNASeqExperiment.tsv
 
-add new lines for new experiment
+Annotation of an experiment, known as a 'STUDY' with accessions in the form of SRP#, ERP#, or DRP# in SRA, and known as a 'Serie' (GSE#) in GEO; add new lines for new experiment
 
 Column name:
 
@@ -191,24 +191,17 @@ Column name:
 * **experimentId**
 * **experimentName**
 * **experimentDescription**
-* **experimentSource**
-* **experimentStatus**
-* **comment**
-* **tags**
+* **experimentSource** mostly SRA, but can be GEO as well
+* **experimentStatus** can be "total" (all the samples were annotated) or "partial" (only some samples were annotated)
+* **comment** any information you consider usefull, was used until recently to report experiment alias
+* **tags** for tagging a big project or consortium, such as FAANG, PhyloFish, etc.
 
 
-
-
-* Add the information for experimentId, experimentName, experimentDescription. This can be copy-pasted from the source page.
-* Add the information for experimentSource. It is mostly SRA but can be GEO as well.
-* Add the information for experimentStatus. It can be "total" (all the samples were annotated) or "partial" (only some samples were annotated).
-* Add a comment if necessary.
-* Add a tag if the experiment belongs to a big project.
 
 
 #### RNAseqLibrary.tsv
 
-Manual annotation of the samples (add new lines for new samples):
+Annotation of the libraries; add new lines for new libraries
 
 
 
