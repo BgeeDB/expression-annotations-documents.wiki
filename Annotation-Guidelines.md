@@ -208,14 +208,13 @@ Annotation of the libraries; add new lines for new libraries
 * **#libraryId** is filled with the SRXid (or the ERXid or DRXid, depending on the source)
 * **experimentId** with the experiment ID (first column of RNASeqExperiment.tsv file)
 * **platform**
-* **~~organId and organName with the organ ID and the organ name from the anatomical ontology~~**. ---> obsolete since annotating on Uberon
 * **anatId** and **anatName** with the Uberon id and the Uberon name for the anatomical structure _(see following section on [anatomical structure annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#anatomical-structures-annotation))_
 * **stageId** and **stageName** with the stage ID and the stage name from the developmental stage ontologies _(see below the section about [developmental stage annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#developmental-stages-annotation))_. Be sure that the organ ID exists at the annotated stage. When a species does not have a dedicated developmental stage ontology, we report the developmental stages directly by the metastages of UBERON used by Bgee, see here top of the page: \
 [https://github.com/obophenotype/developmental-stage-ontologies/blob/master/external/bgee/report.md](https://github.com/obophenotype/developmental-stage-ontologies/blob/master/external/bgee/report.md) \
 This page only reports the species currently present into Bgee. If a species is not yet into Bgee, please annotate with an Uberon metastages, and when this species will be integrated into Bgee, its taxon id will appear in this page. To be sure a species can have a particular stage, such as for example 'UBERON:0000070 pupal stage', you can check the most closest taxon id ('dog' will not have a pupal stage, while 'Chlorops oryzae' will have)
 * **infoOrgan** describe how the organ info is reported from the source (simply report the original info available, can be a copy/paste)
 * **infoStage** describe how the stage info is reported from the source (simply report the original info available, can be a copy/paste)
-* the four next columns (L,M,N,O) are dedicated to automatic filling up if available
+* the four next columns (sampleTitle, sampleSource, sampleDescription, sampleCharacteristics) are dedicated to automatic filling up if available
 * **organAnnotationStatus** and **stageAnnotationStatus** describe how well the organ and stage annotation could be done considering the ontologies. These columns were devised to keep track of annotations that can potentially be modified whenever the ontologies are updated.
 
 It can be:
