@@ -22,9 +22,9 @@
 
 In order to be included in Bgee, expression data needs to be annotated with a developmental stage and an anatomical structure.
 
-This section aims at describing how to annotate the expression data. This is supposed to make the handling of the process easier for new annotators.
+This public wiki aims at describing how the expression data annotation is done in Bgee. But it is also supposed to make the handling of the process easier for new annotators, and may contain gitlab links restricted to Bgee annotators only.
 
-It can also be used as a place to write down some pragmatic choices we have made in the annotated data and that are likely to come again in new data (for example: "do we annotate fasted mice as normal condition?"). For any issues regarding the use of Uberon ontology (for examples: "do we annotate human mammary gland with "thoracic mammary gland" (UBERON:0005200) or with "mammary gland" (UBERON:0001911) "), please check and report on the Gitlab: [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues)
+This wiki can also be used for the annotators as a place to write down some pragmatic choices we have made in the annotated data and that are likely to come again in new data (for example: "do we annotate fasted mice as normal condition?"). For any issues regarding the use of Uberon ontology (for examples: "do we annotate human mammary gland with "thoracic mammary gland" (UBERON:0005200) or with "mammary gland" (UBERON:0001911) "), please check and report on the Gitlab: [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues)
 
 The repository for annotation files is on the Gitlab:
 
@@ -55,7 +55,7 @@ Papers with potential datasets to annotate can also be found on slack channels (
 
 ### Control normality criteria and technologies
 
-* Before annotation, for each experiment check that there are samples with "**normal**" conditions (no knock-out or mutation, no cancer, no treatment...). See below for what we consider currently as [normality](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#normality-criteria-and-accepted-technologies) and the list of accepted technologies.
+Before annotating, for each experiment it is important to check that there are samples with "**normal**" conditions (no knock-out or mutation, no cancer, no treatment...). In the '[Normality criteria and accepted technologies](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#normality-criteria-and-accepted-technologies)' section below are listed what we consider currently as 'normality' and the list of accepted technologies. The scripts that pre-fill the annotation files do have a filtering step for the accepted technologies.
 
 Always try to find the paper that corresponds to each experiment. Often important information is missing from the SRA that can be found in the "Methods" section of the article. Sometimes it is only possible to tell that an experiment does not fulfill the normality criteria by reading the detailed protocol and checking the supplemental files. This is especially important when annotating scRNA-Seq experiments. See the section below: [Retrieve papers with expression data](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#retrieve-papers-with-expression-data).
 
@@ -862,7 +862,7 @@ For GTEx RNAseq data, see [this document](https://docs.google.com/document/d/1Iu
 
 ## Accepted technologies
 
-Some microarray technologies are not (yet) taken into account in Bgee. The table here below reflects the rules we applied on the first annotations, when the main technology was microarray, then before focusing and improving the RNAseq (bulk and single-cell) annotations. 
+The table here below reflects the rules we applied on the first annotations, when the main technology was microarray, then before focusing and improving the RNAseq (bulk and single-cell) annotations.
 > For bulk RNAseq acceptable technologies, they need to be associated to the biotypes (as defined by Ensembl) that those protocols/treatments allow to study, please look at this [file](https://github.com/BgeeDB/bgee_pipeline/blob/develop/source_files/RNA_Seq/biotypes_excluded_absent_calls.tsv)
 
 
