@@ -24,7 +24,7 @@ In order to be included in Bgee, expression data needs to be annotated with a de
 
 This public wiki aims at describing how the expression data annotation is done in Bgee. But it is also supposed to make the handling of the process easier for new annotators, and may contain gitlab links restricted to Bgee annotators only.
 
-This wiki can also be used for the annotators as a place to write down some pragmatic choices we have made in the annotated data and that are likely to come again in new data (for example: "do we annotate fasted mice as normal condition?"). For any issues regarding the use of Uberon ontology (for examples: "do we annotate human mammary gland with "thoracic mammary gland" (UBERON:0005200) or with "mammary gland" (UBERON:0001911) "), please check and report on the Gitlab: [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues)
+This wiki can also be used for the annotators as a place to write down some pragmatic choices they have made in the annotated data and that are likely to come again in new data (for example: "do we annotate fasted mice as normal condition?"). For any issues regarding the use of Uberon ontology (for examples: "do we annotate human mammary gland with "thoracic mammary gland" (UBERON:0005200) or with "mammary gland" (UBERON:0001911) "), please check and report on the Gitlab: [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues)
 
 The repository for annotation files is on the Gitlab:
 
@@ -51,7 +51,7 @@ You can find the scripts in [https://gitlab.sib.swiss/Bgee/scRNA-Seq/-/tree/main
 
 There is also an in-house developed R script to retrieve experiments for bulk RNA-Seq in [https://gitlab.sib.swiss/Bgee/expression-annotations/-/tree/develop/RNA_Seq/utils](https://gitlab.sib.swiss/Bgee/expression-annotations/-/tree/develop/RNA_Seq/utils). 
 
-Papers with potential datasets to annotate can also be found on slack channels (restricted access), #datasets_to_annotate , and #evolexpress, or listed in our [github issue 90](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/90) for bulk RNA-seq, and in [issue 68](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/68) for scRNA-seq (restricted access).
+Papers with potential datasets to annotate can also be found on slack channels (restricted access), #datasets_to_annotate , and #evolexpress, or listed in our [gitlab issue 90](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/90) for bulk RNA-seq, and in [issue 68](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/68) for scRNA-seq (restricted access).
 
 ### Control normality criteria and technologies
 
