@@ -862,87 +862,13 @@ For GTEx RNAseq data, see [this document](https://docs.google.com/document/d/1Iu
 
 ## Accepted technologies
 
-The table here below reflects the rules we applied on the first annotations, when the main technology was microarray, so before focusing and improving the RNAseq (bulk and single-cell) annotations.
+As a curator we need a list of all protocols and treatments to know what is acceptable for Bgee pipeline, both for bulk RNA-Seq and scRNA-Seq. 
 
 * Bulk RNAseq acceptable technologies are available [here](https://docs.google.com/spreadsheets/d/1p1YFrCCjTKccCn1mtSTeJK7MlxMVy-ME6zjnrKs1LMo/edit#gid=0) and need to be associated to the biotypes (as defined by Ensembl) that those protocols/treatments allow to study, please look at this [file](https://github.com/BgeeDB/bgee_pipeline/blob/develop/source_files/RNA_Seq/biotypes_excluded_absent_calls.tsv)
 
+* SRA libraries may be rejected / accepted depending on the criteria reported in this google [spreadsheet](https://docs.google.com/spreadsheets/d/1itGWvVDDI4SrixBqYfhldtp-d0JclvvvVYgs8EYHU6k/edit?usp=sharing), valid for both bulk RNA-Seq and scRNA-Seq. 
 
-<table>
-  <tr>
-   <td><strong>Technology</strong>
-   </td>
-   <td><strong>Include into Bgee?</strong>
-   </td>
-   <td><strong>Comments</strong>
-   </td>
-   <td><strong>Example</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>ChIP-chip (Chromatin immunoprecipitation)
-   </td>
-   <td>No
-   </td>
-   <td><a href="http://www.chiponchip.org/">ChIP-on-chip</a>
-   </td>
-   <td><a href="http://www.ebi.ac.uk/arrayexpress/experiments/E-TABM-736">E-TABM-736</a>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>RIP-Chip (RNA-binding protein immunoprecipitation-microarray)
-   </td>
-   <td>No
-   </td>
-   <td>Technologies for purifying endogenously formed RBP-mRNA complexes from cellular extracts
-   </td>
-   <td><a href="http://www.ebi.ac.uk/arrayexpress/experiments/E-GEOD-12239">E-GEOD-12239</a>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>RNA-Seq (microarrays and transcriptome sequencing)
-   </td>
-   <td>Yes
-   </td>
-   <td>A recently developed approach to transcriptome profiling that uses deep-sequencing technologies, see <a href="http://www.ncbi.nlm.nih.gov/pubmed/19015660">RNA-Seq: a revolutionary tool for transcriptomics.</a>
-   </td>
-   <td><a href="http://www.ebi.ac.uk/microarray-as/ae/browse.html?keywords=E-GEOD-13744">E-GEOD-13744</a>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Exon array (GeneChip Whole Transcript(WT) Sense Target (ST) Labelling Assay
-   </td>
-   <td>No
-   </td>
-   <td>With probes designed to detect each individual exon for known or predicted genes, useful for detecting different splicing isoforms, see <a href="http://www.ki.informatik.hu-berlin.de/wbi/research/publications/2010/tr_exonarrayanalysis.pdf">Analysis of Affymetrix Exon Arrays</a>
-   </td>
-   <td><a href="http://www.ebi.ac.uk/microarray-as/ae/browse.html?keywords=E-GEOD-17757">E-GEOD-17757</a>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Tiling array (a subtype of microarray chips)
-   </td>
-   <td>No
-   </td>
-   <td>For gene expression of previously unidentified genes. Used mainly for ChIP-chip.
-   </td>
-   <td><a href="http://www.ebi.ac.uk/microarray-as/ae/browse.html?keywords=E-GEOD-23220">E-GEOD-23220</a>
-   </td>
-   <td>
-   </td>
-  </tr>
-</table>
-
-
- \
-Check [here](ftp://lausanne.isb-sib.ch/pub/databases/Bgee/bgee_v13_1/chipTypeCorrespondencesAndQualityThresholds) for Affymetrix chip compatibility.
+* Single-cell protocols summary is available [here](https://docs.google.com/spreadsheets/d/1l2SLmf784_pMQ8zznQ048E_HjhM_-mF8p4m4qjZ4T3o/edit?usp=sharing)
 
 
 
