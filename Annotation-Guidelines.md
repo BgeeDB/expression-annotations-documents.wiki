@@ -862,7 +862,8 @@ For GTEx RNAseq data, see [this document](https://docs.google.com/document/d/1Iu
 
 ## Accepted technologies
 
-Some microarray technologies are not (yet) taken into account in Bgee
+Some microarray technologies are not (yet) taken into account in Bgee. The table here below reflects the rules we applied on the first annotations, when the main technology was microarray, then before focusing and improving the RNAseq (bulk and single-cell) annotations. 
+> For bulk RNAseq acceptable technologies, they need to be associated to the biotypes (as defined by Ensembl) that those protocols/treatments allow to study, please look at this [file](https://github.com/BgeeDB/bgee_pipeline/blob/develop/source_files/RNA_Seq/biotypes_excluded_absent_calls.tsv)
 
 
 <table>
@@ -940,7 +941,7 @@ Some microarray technologies are not (yet) taken into account in Bgee
 
 
  \
-we can check [here](ftp://lausanne.isb-sib.ch/pub/databases/Bgee/bgee_v13_1/chipTypeCorrespondencesAndQualityThresholds) Affymetrix chip compatibility for the current pipeline
+Check [here](ftp://lausanne.isb-sib.ch/pub/databases/Bgee/bgee_v13_1/chipTypeCorrespondencesAndQualityThresholds) for Affymetrix chip compatibility.
 
 
 
