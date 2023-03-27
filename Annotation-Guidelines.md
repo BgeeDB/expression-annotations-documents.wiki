@@ -862,8 +862,9 @@ For GTEx RNAseq data, see [this document](https://docs.google.com/document/d/1Iu
 
 ## Accepted technologies
 
-The table here below reflects the rules we applied on the first annotations, when the main technology was microarray, then before focusing and improving the RNAseq (bulk and single-cell) annotations.
-> For bulk RNAseq acceptable technologies, they need to be associated to the biotypes (as defined by Ensembl) that those protocols/treatments allow to study, please look at this [file](https://github.com/BgeeDB/bgee_pipeline/blob/develop/source_files/RNA_Seq/biotypes_excluded_absent_calls.tsv)
+The table here below reflects the rules we applied on the first annotations, when the main technology was microarray, so before focusing and improving the RNAseq (bulk and single-cell) annotations.
+
+* Bulk RNAseq acceptable technologies are available [here](https://docs.google.com/spreadsheets/d/1p1YFrCCjTKccCn1mtSTeJK7MlxMVy-ME6zjnrKs1LMo/edit#gid=0) and need to be associated to the biotypes (as defined by Ensembl) that those protocols/treatments allow to study, please look at this [file](https://github.com/BgeeDB/bgee_pipeline/blob/develop/source_files/RNA_Seq/biotypes_excluded_absent_calls.tsv)
 
 
 <table>
