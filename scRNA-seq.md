@@ -2,6 +2,7 @@ Dedicated page for scRNA-seq expression data annotation.
 
 Follow this [link](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines) for general annotation guidelines in Bgee.
 
+
 # Introduction
 
 scRNA-seq allows to access the transcriptome heterogeneity at cell levels, describing cell types.
@@ -10,7 +11,7 @@ https://www.nature.com/articles/s41368-021-00146-0
 
 scRNA-seq methods can be low throughput (also known as plate-based methods) or high throughput (also known as droplet-based methods), and may concern only nuclei (single-nuclei) instead of the whole cell, see this [review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7289686/) for detailed information.
 
-There are many protocols to generate scRNA-seq libraries, but all follow the same [workflow](https://www.nature.com/articles/s41587-020-00744-z/figures/1):
+There are many protocols to generate scRNA-seq libraries (see [here](https://gitlab.sib.swiss/Bgee/scRNA-Seq/-/tree/main) for a guide with essential information on 30 single-cell protocols), but all follow the same [workflow](https://www.nature.com/articles/s41587-020-00744-z/figures/1):
 
 
 * cell isolation
