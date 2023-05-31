@@ -203,19 +203,24 @@ Column name:
 
 Annotation of the libraries; add new lines for new libraries
 
+Column name:
 
 
-* **#libraryId** is filled with the SRXid (or the ERXid or DRXid, depending on the source)
+
+* **libraryId** is filled with the SRXid (or the ERXid or DRXid, depending on the source)
 * **experimentId** with the experiment ID (first column of RNASeqExperiment.tsv file)
 * **platform**
+* **SRSId** reporting SRSId allows us to check technical replicates: if the same SRSid appears associated with 2 different libraryIds, these libraries are technical replicates. In such case, you have to report a tag in column _replicate_ to let merging these libraries later in the pipeline (for example, put '1' in column _replicate_ for each of these 2 libraries). Biological replicates are the normal status of Bgee libraries.  A 'normal' Bgee library is a library generated from one biological sample, not the results of the same prepared sample (SRSid) sequenced more than once. \
+If the SRSid does not appear in the 'SraRun Table' for any reason, you can retrieve it by seaching directly the SRXid, here an example \
+[https://www.ncbi.nlm.nih.gov/sra/SRX7060169](https://www.ncbi.nlm.nih.gov/sra/SRX7060169)
 * **anatId** and **anatName** with the Uberon id and the Uberon name for the anatomical structure _(see following section on [anatomical structure annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#anatomical-structures-annotation))_
 * **stageId** and **stageName** with the stage ID and the stage name from the developmental stage ontologies _(see below the section about [developmental stage annotation](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#developmental-stages-annotation))_. Be sure that the organ ID exists at the annotated stage. When a species does not have a dedicated developmental stage ontology, we report the developmental stages directly by the metastages of UBERON used by Bgee, see here top of the page: \
 [https://github.com/obophenotype/developmental-stage-ontologies/blob/master/external/bgee/report.md](https://github.com/obophenotype/developmental-stage-ontologies/blob/master/external/bgee/report.md) \
 This page only reports the species currently present into Bgee. If a species is not yet into Bgee, please annotate with an Uberon metastages, and when this species will be integrated into Bgee, its taxon id will appear in this page. To be sure a species can have a particular stage, such as for example 'UBERON:0000070 pupal stage', you can check the most closest taxon id ('dog' will not have a pupal stage, while 'Chlorops oryzae' will have)
+* **url_GSM** is a useful direct link to the GEO page with sample information (provided in the output file of the script 'create_bulk_RNAseq_tables.py')
 * **infoOrgan** describe how the organ info is reported from the source (simply report the original info available, can be a copy/paste)
 * **infoStage** describe how the stage info is reported from the source (simply report the original info available, can be a copy/paste)
-* the four next columns (sampleTitle, sampleSource, sampleDescription, sampleCharacteristics) are dedicated to automatic filling up if available
-* **organAnnotationStatus** and **stageAnnotationStatus** describe how well the organ and stage annotation could be done considering the ontologies. These columns were devised to keep track of annotations that can potentially be modified whenever the ontologies are updated.
+* **anatAnnotationStatus** and **stageAnnotationStatus** describe how well the organ and stage annotation could be done considering the ontologies. These columns were devised to keep track of annotations that can potentially be modified whenever the ontologies are updated.
 
 It can be:
 
@@ -236,47 +241,23 @@ It can be:
     * **other** - any other cases. For example, it's a mixture of organs or stages and we had to report the annotation to a higher term in the ontology (a 'parent' term group just these terms is missing)
 
         Examples: the source reports the sample stage as 10-12 weeks (mouse), the sample is annotated with MmusDv:0000061 early adult stage.
-
-* **organBiologicalStatus** and **stageBiologicalStatus** describe if the organ/stage was completely or partially sampled. These columns were especially devised to handle samples from unknown organ or stage. Thus, they imperatively have to be filled in the cases of unknown samples or for missing child term annotations. For other cases, if the information is readily available, choose the appropriate value, otherwise choose not documented.
-
-It can be:
-
-* 
-    * **full sampling** - the whole organ/stage was sampled.
-
-        Examples: the source reports the sample as whole embryo
-
-* 
-    * **partial sampling** - the organ/stage was only partially sampled.
-
-        Examples: the source reports the sample as biopsie, fraction of an organ...
-
-
-        Examples: The annotation is a missing child term or the stage is unknown and it was consequently annotated with the root of the ontology
-
-
-        Examples: It was a mixture of stages and the annotation was reported to a higher term.
-
-* 
-    * **not documented** - information on the fullness of the sample was not readily available.
-
-        Examples: the source doesn't precise anything.
-
 * **sex** is for the sex of the animal the sample was taken from. It can be M (male), F (female), NA (not available, unknown), mixed (both male and female).
 * **strain** is for the strain of the animal the sample was taken from (_see below, [strain annotation and harmonization section](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#strain-annotation-and-strain-harmonization)_ procedure).
+* **genotype**
 * **speciesID** for the taxon such as reported from [NCBI Taxonomy database](https://www.ncbi.nlm.nih.gov/taxonomy)
-* **comment** is for comments (free text). Anything special about the annotation of the experiment should be written there. Comments such as: lactating or pregnant female...
+* **protocol**
+* **protocolType**
+* **RNASelection**
+* **globin_reduction** is used to report information about blood samples where a globin depletion was applied before sequencing, see [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/74](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/74)
+* **replicate** is to report technical replicates by taging the identical SRSid (see above, _SRSId_ column)
+* **sampleTitle**
+* **PATOid**
+* **PATOname**
+* **comment** is for annotator's comments (free text). Anything special about the annotation of the experiment should be written there.
+* **condition** is to report any information about the sample condition
 * **annotatorID** is for the first two letters of the first name and the first letter of the surname of the person that annotated the sample. Don't forget to change this if you modify the annotation!
 * **lastModificationDate** is for the most recent date (format year-month-day) the annotation was modified. Don't forget to change this if you modify the annotation!
-* **replicate **is to report technical replicates by taging the identical SRSid (see below)
-* infoReplicate: not mandatory, was needed when we started to understand how to detect technical replicates
-* **SRSId **you have to put the SRSid in this column, and to use column 'replicate' to only report technical replicates, if any. If you put a comment such as 'biological replicate' in column 'infoReplicate' (which is fine), you can not put a number in column 'replicate'. Biological replicates are the normal status of Bgee libraries.  A 'normal' Bgee library is a library generated from one biological sample, not the results of the same sample (SRSid) sequenced more than once. \
-If the SRSid does not appear in the ''SraRun Table' for any reason, you can retrieve it by seaching directly the SRXid, here an example \
-[https://www.ncbi.nlm.nih.gov/sra/SRX7060169](https://www.ncbi.nlm.nih.gov/sra/SRX7060169)
-* tags: not mandatory, exists also in RNASeqExperiment.tsv file, where it is more suitable
-* **RNASeqProtocol**, may be currently any of: polyA, miRNA, circRNA, lncRNA, ribo-minus. This list evolves depending on the setting of the Bgee pipeline, and is then related to the RNASeqLibrary_not_included.tsv files, see also [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/29](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/29)
-* physiological status, currently not mandatory but useful to report any information about the sample condition
-* **globin_reduction** is used to report information about blood samples where a globin depletion was applied before sequencing, see [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/74](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/74)
+
 
 
 ## Automated pre-filling of annotation files
