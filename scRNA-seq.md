@@ -22,8 +22,15 @@ There are many protocols to generate scRNA-seq libraries (see [here](https://git
 
 # scRNA-seq annotation
 
-We started with full-length (FL) scRNA-seq annotation, because the library preparation is closely related to the one for bulk RNA-seq.
-But many interesting datasets are generated from target-based (TB) scRNA-seq, and we adapted our annotation process to capture this type of scRNA-seq too.
+We annotate full-length (FL) scRNA-seq datasets, and target-based (TB) scRNA-seq datasets in a common library annotation file, 'scRNASeqLibrary_merged.tsv'. 
+
+Full-length scRNA-seq libraries are single-cell libraries that each contains a unique cell type. The cell type is either known a priori, or can be defined more precisely a posteriori by clustering. These libraries of full-length experiment are annotated with cell type mapping in the common annotation file 'scRNASeqLibrary_merged.tsv'.
+
+Target-based scRNA-seq libraries are single-cell libraries that each contains more than a cell type, and to report and further annotate each cell types, it is necessary to have **barcodes**/UMI linked to each individual cells. See [here](https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/scrna-umis/tutorial.html) detailed information about barcodes.
+It may happen that the same barcode reports different cell types in the same experiment: such case is normal, as the number of available barcodes is somehow limited. However inside a library, each barcode has to be unique to a cell type.
+A clustering information may be associated to target-based experiment and allow to define precise cell types. As a consequence of barcode/UMI linked to each individual cells, target-based (TB) experiments have in addition a separate 'barcode' file, where the cell types information are reported and mapped.
+
+
 ## cell isolation
 This step is crucial to follow the general bgee rules of normality. As explained below, we had however to reconsider our normality rules for scRNA-seq annotation, because many protocols use transgenic strains to facilitate cell isolation (even if cellular side effects resulting from GFP expression for example have been reported, as described in this [paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866891/)).
 
@@ -43,66 +50,44 @@ see this [picture](https://andreabrandlab.org/gal-4-system) of Drosophila usual 
 
 As part of the improvement of our annotation process, we report 'genotype' in the FL and TB annotation files in addition to the strain information.
 
-## scRNASeqFL (full-length scRNA-seq)
-
-Full-length scRNA-seq libraries are single-cell libraries that each contains a unique cell type. The cell type is either known a priori, or can be defined more precisely a posteriori by clustering.
-
-### currently accepted protocols
- * Smart-seq
-
- * Smart-seq2
-
-### table format for scRNASeqFLLibrary.tsv file
-
-* libraryId
-* experimentId
-* platform
-* anatId > the identifier used in mapping the anatomical structure, usually UBERON id
-* anatName > the name associated to the _anatID_
-* cellTypeId_abInitio > the identifier used in the mapping of the cell type from column _infoCellType_abInitio_ and provided by the authors before any orignal analysis (clustering) that may allow to precise the cell type (see column _cellTypeId_Cluster_)
-* cellTypeName_abInitio > the name associated to the _cellTypeId_abInitio_
-* markers > this column can report any marker associated to the cell type (usually find in the paper, and associated to the cluster)
-* stageId
-* stageName
-* infoOrgan
-* infoCellType_abInitio
-* infoStage
-* sampleTitle
-* clusterId
-* clusterName
-* cellTypeId_Cluster
-* cellTypeName_Cluster
-* cellTypeAnnotationStatus
-* stageAnnotationStatus
-* stageBiologicalStatus
-* sex
-* strain
-* genotype
-* speciesId
-* comment
-* annotatorId
-* lastModificationDate
-* replicate
-* infoReplicate
-* SRSId
-* tags
-* protocol
-* protocolType (= Full-length)
 
 
-## scRNASeqTB (target-based scRNA-seq)
+### table format for scRNASeqLibrary_merged.tsv file
 
-Target-based scRNA-seq libraries are single-cell libraries that each contains more than a cell type, and to report and further annotate each cell types, it is necessary to have **barcodes**/UMI linked to each individual cells. See [here](https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/scrna-umis/tutorial.html) detailed information about barcodes.
+Column name:
 
-It may happen that the same barcode reports different cell types in the same experiment: such case is normal, as the number of available barcodes is somehow limited. However inside a library, each barcode has to be unique to a cell type.
 
-A clustering information may be associated to target-based experiment and allow to define precise cell types.
-
-### currently accepted protocols
-
- * 10X Genomics: it exists different version that we report in file scRNASeqTBLibrary.tsv, column AE 'whiteList' (so far only 'whiteList' = v2 or v3 are reported, for explanations about whiteList and difference between v2 and v3 see [here](https://teichlab.github.io/scg_lib_structs/methods_html/10xChromium3.html))
-
- * CEL-seq2
-
- * Drop-seq
+* **libraryId**
+* **experimentId**
+* **platform**
+* **SRSId**
+* **anatId** the identifier used in mapping the anatomical structure, usually UBERON id
+* **anatName** the name associated to the _anatID_
+* **cellTypeId** the cell type ID to insert in the Bgee database. It can be the ID of the term present in the _infoCellType_abInitio_ column if no _infoCellType_inferred_ is present. If a _infoCellType_inferred_ is present then the _cellTypeId_ corresponds to the ID of the term present in this column.
+* **cellTypeName** the cell type name of the _cellTypeId_
+* **stageId**
+* **stageName**
+* **url_GSM**
+* **infoOrgan**
+* **infoCellType_abInitio**  ab initio info from SRA: cell type information provided by the authors before any original analysis that may allow precising/defining the cell type (clustering for instance, in full-length experiment, barcode processing in target-based experiment)
+* **infoCellType_inferred** inferred (clustered) annotation from the paper or sometimes from SRA
+* **clusterId** 
+* **clusterName**
+* **infoStage**
+* **anatAnnotationStatus**
+* **cellTypeAnnotationStatus**
+* **stageAnnotationStatus**
+* **sex**
+* **strain**
+* **genotype**
+* **speciesId**
+* **RNAseqTags**
+* **protocol**
+* **protocolType**
+* **lib_name**
+* **sampleTitle**
+* **comment**
+* **condition**
+* **annotatorId**
+* **lastModificationDate**
 
