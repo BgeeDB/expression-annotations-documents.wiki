@@ -193,7 +193,14 @@ Column name:
 * **experimentDescription**
 * **experimentSource** mostly SRA, but can be GEO as well
 * **experimentStatus** can be "total" (all the samples were annotated) or "partial" (only some samples were annotated)
-* **comment** any information you consider useful, the script reports experiment alias and PMID
+* **numberOfAnnotatedLibraries** number of libraries reported in the annotation file
+* **protocol**
+* **protocolType**
+* **GSE** alias to GEO project
+* **Bioproject**
+* **PMID** or DOID, reference to publication
+* **PMID_url** the url to easily access the publication
+* **comment** any information you consider useful
 * **projectTags** for tagging a big project or consortium, such as FAANG, PhyloFish, etc.
 
 
