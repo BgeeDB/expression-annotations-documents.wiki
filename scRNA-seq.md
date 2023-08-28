@@ -31,8 +31,9 @@ It may happen that the same barcode reports different cell types in the same exp
 A clustering information may be associated to target-based experiment and allow to define precise cell types. As a consequence of barcode/UMI linked to each individual cells, target-based (TB) experiments have in addition a separate 'barcode' file, where the cell types information are reported and mapped.
 
 
-## cell isolation
-This first step in the workflow is crucial to determine if the dataset does actually match the general rules of Bgee normality. As explained below, we had however to reconsider our normality rules for scRNA-seq annotation, because many protocols use transgenic strains to facilitate cell isolation (even if cellular side effects resulting from GFP expression for example have been reported, as described in this [paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866891/)).
+## Identifying single-cell datasets to annotate
+
+Cell isolation is the first step in the workflow and is crucial to determine if the dataset does actually match the general rules of Bgee normality. As explained below, we had however to reconsider our normality rules for scRNA-seq annotation, because many protocols use transgenic strains to facilitate cell isolation (even if cellular side effects resulting from GFP expression for example have been reported, as described in this [paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866891/)).
 
 * The ideal isolation protocol is using antibodies staining, then FACS or MACS protocols that isolate cells from tissues, rather in a mechanical way.
 * We may do accept transgenic cells with constitutive reporter genes (e.g. GFP, YFP, dtTomato) if there is a big gain of interesting samples (see below integrating data from big consortium).
@@ -51,8 +52,9 @@ see this [picture](https://andreabrandlab.org/gal-4-system) of Drosophila usual 
 As part of the improvement of our annotation process, we report 'genotype' in the FL and TB annotation files in addition to the strain information.
 
 
+## format of the annotation files
 
-## table format for scRNASeqLibrary_merged.tsv file
+### table format for scRNASeqLibrary_merged.tsv file
 
 Column name:
 
@@ -91,7 +93,7 @@ Column name:
 * **annotatorId**
 * **lastModificationDate**
 
-## table format for barcode file
+### table format for barcode file
 
 Each target-based experiment does have library information reported into the scRNASeqLibrary_merged.tsv file, but also does have a dedicated barcode file, 'scRNASeq_barcode_EXPID.tsv' where EXPID is the identifier for the experiment. This file is the final annotation file for target-based experiment, with cell type description of the different cells present in each library.
 
@@ -101,6 +103,8 @@ Each target-based experiment does have library information reported into the scR
 ## how to map the cell description to the Cell Ontology
 
 The annotation work itself consists mapping the cell type reported by the authors to the classes available in the [Cell Ontology](https://github.com/obophenotype/cell-ontology), or maybe in the [Provisional Cell Ontology](https://github.com/obophenotype/provisional_cell_ontology).
-Sometimes there is not a cell type reported as the final annotation by the authors, but instead a tissue. In such case, either we can consider the final identified cell type as a 'somatic cell' and map to CL:0002371 ! somatic cell, or we can specify a bit the cell depending on the tissue, but carefully. For example, 'liver' has still to be reported as 'somatic cell' because it exists cell types other than 'hepatocyte' in a liver tissue. But for 'brain' for example, we can report to CL:0002319 ! neural cell because of its broad definition:
-def: "A cell that is part of the nervous system." [GOC:tfm, ISBN:0618947256]
+
+Sometimes this is not a cell type reported as the final annotation by the authors, but instead a tissue. 
+
+In such case, either we can consider the final identified cell type as a 'somatic cell' and map to CL:0002371 ! somatic cell, or we can specify a bit the cell depending on the tissue, but carefully. For example, 'liver' has still to be reported as 'somatic cell' because it exists cell types other than 'hepatocyte' in a liver tissue. But for 'brain' for example, we can report to CL:0002319 ! neural cell because of its broad definition: "A cell that is part of the nervous system."
 
