@@ -32,7 +32,7 @@ A clustering information may be associated to target-based experiment and allow 
 
 
 ## cell isolation
-This step is crucial to follow the general bgee rules of normality. As explained below, we had however to reconsider our normality rules for scRNA-seq annotation, because many protocols use transgenic strains to facilitate cell isolation (even if cellular side effects resulting from GFP expression for example have been reported, as described in this [paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866891/)).
+This first step in the workflow is crucial to determine if the dataset does actually match the general rules of Bgee normality. As explained below, we had however to reconsider our normality rules for scRNA-seq annotation, because many protocols use transgenic strains to facilitate cell isolation (even if cellular side effects resulting from GFP expression for example have been reported, as described in this [paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866891/)).
 
 * The ideal isolation protocol is using antibodies staining, then FACS or MACS protocols that isolate cells from tissues, rather in a mechanical way.
 * We may do accept transgenic cells with constitutive reporter genes (e.g. GFP, YFP, dtTomato) if there is a big gain of interesting samples (see below integrating data from big consortium).
@@ -90,4 +90,9 @@ Column name:
 * **condition**
 * **annotatorId**
 * **lastModificationDate**
+
+## how to map the cell description to the Cell Ontology
+
+The annnotation work itself is mapping the cell type reported by the authors to the classes available in the [Cell Ontology](https://github.com/obophenotype/cell-ontology), or maybe in the [Provisional Cell Ontology](https://github.com/obophenotype/provisional_cell_ontology).
+
 
