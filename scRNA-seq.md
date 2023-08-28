@@ -69,7 +69,7 @@ Column name:
 * **stageName**
 * **url_GSM**
 * **infoOrgan**
-* **infoCellType_abInitio**  ab initio info from SRA: cell type information provided by the authors before any original analysis that may allow precising/defining the cell type (clustering for instance, in full-length experiment, barcode processing in target-based experiment)
+* **infoCellType_abInitio**  ab initio info from SRA: cell type information provided by the authors before any original analysis that may allow precising/defining the cell type (clustering for instance, in full-length experiment, or barcode processing in target-based experiment)
 * **infoCellType_inferred** inferred (clustered) annotation from the paper or sometimes from SRA
 * **clusterId** 
 * **clusterName**
@@ -91,8 +91,11 @@ Column name:
 * **annotatorId**
 * **lastModificationDate**
 
+### table format for barcode file
+
+
 ## how to map the cell description to the Cell Ontology
 
 The annnotation work itself is mapping the cell type reported by the authors to the classes available in the [Cell Ontology](https://github.com/obophenotype/cell-ontology), or maybe in the [Provisional Cell Ontology](https://github.com/obophenotype/provisional_cell_ontology).
-
+While this work should be relatively easy for droplet-based datasets where a cell type is reported for each library, the work is a bit tricky for target-based datasets, where each library contains different cell types available in the barcode file. 
 
