@@ -52,7 +52,7 @@ As part of the improvement of our annotation process, we report 'genotype' in th
 
 
 
-### table format for scRNASeqLibrary_merged.tsv file
+## table format for scRNASeqLibrary_merged.tsv file
 
 Column name:
 
@@ -91,11 +91,16 @@ Column name:
 * **annotatorId**
 * **lastModificationDate**
 
-### table format for barcode file
+## table format for barcode file
+
+Each target-based experiment does have library information reported into the scRNASeqLibrary_merged.tsv file, but also does have a dedicated barcode file, 'scRNASeq_barcode_EXPID.tsv' where EXPID is the identifier for the experiment. This file is the final annotation file for target-based experiment, with cell type description of the different cells present in each library.
+
+(list of column names with description)
 
 
 ## how to map the cell description to the Cell Ontology
 
-The annnotation work itself is mapping the cell type reported by the authors to the classes available in the [Cell Ontology](https://github.com/obophenotype/cell-ontology), or maybe in the [Provisional Cell Ontology](https://github.com/obophenotype/provisional_cell_ontology).
-While this work should be relatively easy for droplet-based datasets where a cell type is reported for each library, the work is a bit tricky for target-based datasets, where each library contains different cell types available in the barcode file. 
+The annotation work itself consists mapping the cell type reported by the authors to the classes available in the [Cell Ontology](https://github.com/obophenotype/cell-ontology), or maybe in the [Provisional Cell Ontology](https://github.com/obophenotype/provisional_cell_ontology).
+Sometimes there is not a cell type reported as the final annotation by the authors, but instead a tissue. In such case, either we can consider the final identified cell type as a 'somatic cell' and map to CL:0002371 ! somatic cell, or we can specify a bit the cell depending on the tissue, but carefully. For example, 'liver' has still to be reported as 'somatic cell' because it exists cell types other than 'hepatocyte' in a liver tissue. But for 'brain' for example, we can report to CL:0002319 ! neural cell because of its broad definition:
+def: "A cell that is part of the nervous system." [GOC:tfm, ISBN:0618947256]
 
