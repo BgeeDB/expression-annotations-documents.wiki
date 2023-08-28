@@ -63,16 +63,16 @@ Column name:
 * **experimentId**
 * **platform**
 * **SRSId**
-* **anatId** the identifier used in mapping the anatomical structure, usually UBERON id
-* **anatName** the name associated to the _anatID_
-* **cellTypeId** the cell type ID to insert in the Bgee database. It can be the ID of the term present in the _infoCellType_abInitio_ column if no _infoCellType_inferred_ is present. If a _infoCellType_inferred_ is present then the _cellTypeId_ corresponds to the ID of the term present in this column.
-* **cellTypeName** the cell type name of the _cellTypeId_
+* **anatId**, the identifier used in mapping the anatomical structure, usually UBERON id
+* **anatName**, the name associated to the _anatID_
+* **cellTypeId**, the cell type ID to insert in the Bgee database. It can be the ID of the term present in the _infoCellType_abInitio_ column if no _infoCellType_inferred_ is present. If a _infoCellType_inferred_ is present then the _cellTypeId_ corresponds to the ID of the term present in this column.
+* **cellTypeName**, the cell type name of the _cellTypeId_
 * **stageId**
 * **stageName**
 * **url_GSM**
 * **infoOrgan**
-* **infoCellType_abInitio**  ab initio info from SRA: cell type information provided by the authors before any original analysis that may allow precising/defining the cell type (clustering for instance, in full-length experiment, or barcode processing in target-based experiment)
-* **infoCellType_inferred** inferred (clustered) annotation from the paper or sometimes from SRA
+* **infoCellType_abInitio**,  ab initio info from SRA: cell type information provided by the authors before any original analysis that may allow precising/defining the cell type (clustering for instance, in full-length experiment, or barcode processing in target-based experiment)
+* **infoCellType_inferred**, inferred (clustered) annotation from the paper or sometimes from SRA
 * **clusterId** 
 * **clusterName**
 * **infoStage**
@@ -97,7 +97,20 @@ Column name:
 
 Each target-based experiment does have library information reported into the scRNASeqLibrary_merged.tsv file, but also does have a dedicated barcode file, 'scRNASeq_barcode_EXPID.tsv' where EXPID is the identifier for the experiment. This file is the final annotation file for target-based experiment, with cell type description of the different cells present in each library.
 
-(list of column names with description)
+* **barcode**
+* **cluster**
+* **library**
+* **experiment**
+* **tissue**
+* **cell_type**
+* **anatId_a_posteriori**, the ID of the anatomical entity that the cell type may determine as being other than the tissue in the library file
+* **anatName_a_posteriori**, the name of the anatomical entity ID determined by the cell type, if any
+* **anat_a_posteriori_annotationStatus**
+* **cellTypeId**
+* **cellTypeName**
+* **cellTypeAnnotationStatus**
+* **name_Library**
+* **comments**
 
 
 ## how to map the cell description to the Cell Ontology
@@ -106,5 +119,18 @@ The annotation work itself consists mapping the cell type reported by the author
 
 Sometimes this is not a cell type reported as the final annotation by the authors, but instead a tissue. 
 
-In such case, either we can consider the final identified cell type as a 'somatic cell' and map to CL:0002371 ! somatic cell, or we can specify a bit the cell depending on the tissue, but carefully. For example, 'liver' has still to be reported as 'somatic cell' because it exists cell types other than 'hepatocyte' in a liver tissue. But for 'brain' for example, we can report to CL:0002319 ! neural cell because of its broad definition: "A cell that is part of the nervous system."
+In such case, either we can consider the final identified cell type as a 'somatic cell' and map to CL:0002371 ! somatic cell, (or 'germ cell', to map to CL:0000586 ! germ cell, or even to CL:0000015 ! male germ cell/CL:0000021 ! female germ cell) or we can specify a bit the cell depending on the tissue, but carefully. For example, 'liver' has still to be reported as 'somatic cell' because it exists cell types other than 'hepatocyte' in a liver tissue. But for 'brain' for example, we can report to CL:0002319 ! neural cell because of its broad definition: "A cell that is part of the nervous system."
+
+Special cases for cell type annotation in barcode file: 
+
+1. It may happen that the cell type info provided by the authors by using barcodes talks about a cell that is known so far to belong to a tissue different from the one reported in the annotation file:
+it could be a potential contaminant cell, or a misdetected cell. Or maybe this cell type was so far not detected in this anatomical structure. Or we need to update the cell type relationships in the CL ontology. 
+
+In such case, we reannotate the tissue by filling-up the column names 'anatId_a_posteriori' and 'anatName_a_posteriori' in the barcode file. Another solution can be reporting a new tag in the 'cellTypeAnnotationStatus' column, for example 'dubious cell type'.
+
+2. The cell type info provided by the authors by using barcodes can also provide a more precise description of the anatomical entity, in such case the 'anatId_a_posteriori' is simply a sub-part of the anatomical entity reported in the library annotation file. We reannotate the tissue by filling-up the column names 'anatId_a_posteriori' and 'anatName_a_posteriori' in the barcode file.
+
+Note that Bgee pipeline only consider cell types mapped in the barcode file if this file exists for an experiment (target-based experiment).
+
+
 
