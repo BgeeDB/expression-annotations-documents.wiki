@@ -128,9 +128,9 @@ it could be a potential contaminant cell, or a misdetected cell. Or maybe this c
 
 In such case, we reannotate the tissue by filling-up the column names 'anatId_a_posteriori' and 'anatName_a_posteriori' in the barcode file. Another solution can be reporting a new tag in the 'cellTypeAnnotationStatus' column, for example 'dubious cell type'.
 
-2. The cell type info provided by the authors by using barcodes can also provide a more precise description of the anatomical entity, in such case the 'anatId_a_posteriori' is simply a sub-part of the anatomical entity reported in the library annotation file. We reannotate the tissue by filling-up the column names 'anatId_a_posteriori' and 'anatName_a_posteriori' in the barcode file.
+2. The cell types provided by the authors by using barcodes can sometimes infer a more precise organ as compared to the library annotation, in such case the 'anatId_a_posteriori' is simply a sub-part of the anatomical entity reported in the library annotation file. We reannotate the tissue by filling-up the column names 'anatId_a_posteriori' and 'anatName_a_posteriori' in the barcode file.
 
-Note that Bgee pipeline only consider cell types mapped in the barcode file if this file exists for an experiment (target-based experiment).
+Note that Bgee pipeline only consider cell types mapped in the barcode file, if this file exists for an experiment (target-based experiment).
 
 
 
