@@ -119,7 +119,7 @@ The annotation work itself consists mapping the cell type reported by the author
 
 Sometimes this is not a cell type reported as the final annotation by the authors, but instead a tissue. 
 
-In such case, either we can consider the final identified cell type as a 'somatic cell' and map to CL:0002371 ! somatic cell, (or 'germ cell', to map to CL:0000586 ! germ cell, or even to CL:0000015 ! male germ cell/CL:0000021 ! female germ cell) or we can specify a bit the cell depending on the tissue, but carefully. For example, 'liver' has still to be reported as 'somatic cell' because it exists cell types other than 'hepatocyte' in a liver tissue. But for 'brain' for example, we can report to CL:0002319 ! neural cell because of its broad definition: "A cell that is part of the nervous system."
+In such a case, either we can consider the final identified cell type as a 'somatic cell' and map to CL:0002371 ! somatic cell, (or 'germ cell', to map to CL:0000586 ! germ cell, or even to CL:0000015 ! male germ cell/CL:0000021 ! female germ cell) or we can specify a bit the cell depending on the tissue, but carefully. For example, 'liver' has still to be reported as 'somatic cell' because it exists cell types other than 'hepatocyte' in a liver tissue. But for 'brain' for example, we can report to CL:0002319 ! neural cell because of its broad definition: "A cell that is part of the nervous system."
 
 Special cases for cell type annotation in barcode file: 
 
