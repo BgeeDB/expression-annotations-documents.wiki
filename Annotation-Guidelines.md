@@ -420,6 +420,8 @@ Be careful, same names in different ontologies do not cover same period of time.
 
 Note that currently 'root' of species specific developmental stages ontologies (named 'xxx life cycle') are mapped to UBERON:0000104 life cycle, but there is an exception with WBls where Wbls:0000002 (Name: all stages Ce) is mapped to UBERON:0000105 life cycle stage, so in case there is no information about C.elegans stages, please annotate directly with UBERON:0000104 life cycle
 
+**how to deal with age continuation**: the is some overlap between developmental stages (e.g. 4 weeks old = over 28 and under 35 days; 5 weeks old = over 35 and under 42 days). in these scenarios we round up (e.g. you sample is 35 days we annotate as 5 weeks old). generally, we treat the lower number as inclusive and the larger number as exclusive (4 week old stage is applicable when: 28 days <= age < 35 days).
+
 **28 years since birth** annotated with HsapDO:0000122 (28 years) is tagged perfect match (stageAnnotationStatus) and not documented (stageBiologicalStatus)
 
 **21 and 29 and 51 and 55 years since birth** annotated with HsapDO:0000087 (adult stage) is tagged <span style="text-decoration:underline;">other</span> (stageAnnotationStatus) and <span style="text-decoration:underline;">partial sampling</span> (stageBiologicalStatus) (_other_ means here _missing parent_)
