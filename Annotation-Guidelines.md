@@ -194,7 +194,7 @@ Column name:
 * **experimentSource** mostly SRA, but can be GEO as well
 * **experimentStatus** can be "total" (all the samples were annotated) or "partial" (only some samples were annotated)
 * **numberOfAnnotatedLibraries** number of libraries reported in the annotation file
-* **protocol**
+* **protocol** see '[bulk_kits.csv](https://gitlab.sib.swiss/Bgee/scRNA-Seq/-/blob/main/scripts/bulk_kits.csv?ref_type=heads)' for a full information (restricted access)
 * **protocolType**
 * **GSE** alias to GEO project
 * **Bioproject**
