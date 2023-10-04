@@ -252,9 +252,15 @@ It can be:
 * **strain** is for the strain of the animal the sample was taken from (_see below, [strain annotation and harmonization section](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#strain-annotation-and-strain-harmonization)_ procedure).
 * **genotype**
 * **speciesID** for the taxon such as reported from [NCBI Taxonomy database](https://www.ncbi.nlm.nih.gov/taxonomy)
-* **protocol**
-* **protocolType**
-* **RNASelection**
+* **protocol** list of currently reported protocols: TruSeq RNA sample Preparation Kit; TruSeq Stranded mRNA; TruSeq Stranded Total RNA
+* **protocolType** list of currently reported protocol type: full_length
+* **RNASelection** list of currently reported RNA selection: polyA, ribo-minus, miRNA, lncRNA, circRNA
+        
+> the information for RNASelection is sometimes only in publication, specially for ribo-minus information. 
+
+> Note that 'protocolType=TruSeq Stranded Total RNA' is by default a 'RNASelection=ribo-minus', because it includes a Ribo-Zero kit, see here the [Illumina product sheet](https://emea.illumina.com/products/by-type/sequencing-kits/library-prep-kits/truseq-stranded-total-rna.html)
+
+>Other kits that mean ribosome depletion are: RiboMinus kit, RiboErase kit
 * **globin_reduction** is used to report information about blood samples where a globin depletion was applied before sequencing, see [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/74](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/74)
 * **replicate** is to report technical replicates by taging the identical SRSid (see above, _SRSId_ column)
 * **sampleTitle**
