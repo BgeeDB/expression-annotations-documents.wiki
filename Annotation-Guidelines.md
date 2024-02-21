@@ -64,7 +64,12 @@ BE CAREFUL: what is called control does not always correspond to "**normal**" co
 # Manual annotation of expression data
 
 In this section we give an overview of the files used for annotation and the way annotation fields are filled when annotating an experiment.
-There are scripts to automatically help pre-filling the annotation file, see https://gitlab.sib.swiss/Bgee/scRNA-Seq/-/tree/main/scripts. See the script README files for documentation, instructions and examples. Detailed instructions and tips for the annotation of anatomical structures and developmental stages are given in the sections below.
+
+There are scripts to automatically help pre-filling the annotation file, see https://gitlab.sib.swiss/Bgee/scRNA-Seq/-/tree/main/scripts. See the script README files for documentation, instructions and examples. 
+
+Detailed instructions and tips for the annotation of anatomical structures and developmental stages are given in the sections below.
+
+Please remember looking at the page for Bgee accepted technologies before starting your annotations https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#accepted-technologies
 
 ## RNA-seq data
 
