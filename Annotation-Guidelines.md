@@ -860,7 +860,7 @@ For GTEx RNAseq data, see [this document](https://docs.google.com/document/d/1Iu
 
 As a curator we need a list of all protocols and treatments to know what is acceptable for Bgee pipeline, both for bulk RNA-Seq and scRNA-Seq. 
 
-* Bulk RNAseq acceptable technologies are available [here](https://docs.google.com/spreadsheets/d/1p1YFrCCjTKccCn1mtSTeJK7MlxMVy-ME6zjnrKs1LMo/edit#gid=0) and need to be associated to the biotypes (as defined by Ensembl) that those protocols/treatments allow to study, please look at this [file](https://github.com/BgeeDB/bgee_pipeline/blob/develop/source_files/RNA_Seq/biotypes_excluded_absent_calls.tsv)
+* A list of bulk RNAseq current technologies is available [here](https://docs.google.com/spreadsheets/d/1p1YFrCCjTKccCn1mtSTeJK7MlxMVy-ME6zjnrKs1LMo/edit#gid=0) and need to be associated to the biotypes (as defined by Ensembl) that those protocols/treatments allow to study, please look at this [file](https://github.com/BgeeDB/bgee_pipeline/blob/develop/source_files/RNA_Seq/biotypes_excluded_absent_calls.tsv)
 
 * SRA libraries may be rejected / accepted depending on the criteria reported in this google [spreadsheet](https://docs.google.com/spreadsheets/d/1itGWvVDDI4SrixBqYfhldtp-d0JclvvvVYgs8EYHU6k/edit?usp=sharing), valid for both bulk RNA-Seq and scRNA-Seq. 
 
