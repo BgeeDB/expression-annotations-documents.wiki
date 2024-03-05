@@ -2,7 +2,7 @@
 * [Introduction](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Introduction)
 * [Annotation process](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Annotation-process)
   * [Finding datasets to annotate](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Finding-datasets-to-annotate)
-  * [Control normality criteria and technologies](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#FControl-normality-criteria-and-technologies)
+  * [Control normality criteria and technologies](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Control-normality-criteria-and-technologies)
 * [Manual annotation of expression data](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#Manual-annotation-of-expression-data)
   * [RNA-seq data](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#RNA-seq-data)
   * [scRNA-seq data](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#scRNA-seq-data)
