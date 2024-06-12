@@ -905,6 +905,7 @@ AMERICAN INDIAN OR ALASKA NATIVE, ASIAN, BLACK OR AFRICAN AMERICAN, NATIVE HAWAI
 For Mouse:
 
 [https://www.ncbi.nlm.nih.gov/pubmed/18432639](https://www.ncbi.nlm.nih.gov/pubmed/18432639)
+also check out this [mouse strain page from jax lab/MGI](https://www.informatics.jax.org/home/strain) 
 
 For Drosophila:
 
