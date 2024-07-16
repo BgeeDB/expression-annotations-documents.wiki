@@ -18,7 +18,7 @@ This is where we will explain the content of the annotation files, describe each
 | PMID |  id associated with paper that produced the data given by pubmed   | 8 digits | When Available |
 | reference_url |  link to the paper that produced the data | hyperlink | When Available |
 | DOI |  the doi associated with the paper that produced the data  | format is 10.nums/numsorletters | When Available |
-| xrefs |  other IDs associated with experiment   | SRA (for SRP, ERP and DRP IDs), GEO, ArrayExpress, PMID | When Available |
+| xrefs |  other IDs associated with experiment   | SRA (for SRP, ERP and DRP IDs), GEO, ArrayExpress, PMID, URL | When Available |
 | comment |  extra info input at annotator discretion   | none | N |
 
 
@@ -44,7 +44,7 @@ This is where we will explain the content of the annotation files, describe each
 | PMID |  id associated with paper that produced the data given by pubmed   | 8 digits | When Available |
 | reference_url |  link to the paper that produced the data | hyperlink | When Available |
 | DOI |  the doi associated with the paper that produced the data  | format is 10.nums/numsorletters | When Available |
-| xrefs |  other IDs associated with experiment   | SRA, ENA, DDBJ, GEO, ArrayExpress, PMID | When Available |
+| xrefs |  other IDs associated with experiment   | SRA, ENA, DDBJ, GEO, ArrayExpress, PMID, URL | When Available |
 | comment |  extra info input at annotator discretion   | none | N |
 
 ## Library file
