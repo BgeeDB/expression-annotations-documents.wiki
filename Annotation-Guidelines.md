@@ -205,7 +205,7 @@ Column name:
 * **Bioproject**
 * **PMID** or DOID, reference to publication
 * **PMID_url** the url to easily access the publication
-* **comment** any information you consider useful
+* **comment** any information you consider useful (please use '[Bgee curator notes:...]' to report your own comments, for distinguishing from copy/paste sentences from publication)
 * **projectTags** for tagging a big project or consortium, such as FAANG, PhyloFish, etc.
 
 
