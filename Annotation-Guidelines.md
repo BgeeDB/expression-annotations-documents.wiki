@@ -375,6 +375,8 @@ relationship: has_quality PATO:0001422 ! dead
 
 **Hippocampus** annotated with UBERON:0001954 Ammon's horn
 
+**longissimus dorsi** annotated with UBERON:0001401 longissimus thoracis muscle
+
  \
 ANiknejad 09:15, 24 January 2013 (UTC)how to annotate **snout epidermis** ? with UBERON:0001003 epidermis or with UBERON:1000015 skin of snout ? in each case will be + missing child term
 
