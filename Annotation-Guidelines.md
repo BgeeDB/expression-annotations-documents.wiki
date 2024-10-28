@@ -971,7 +971,7 @@ Rabbit:
 
 ## EST data
 
-see also the [Tips from the expert](http://wiki.isb-sib.ch/mrrwiki/Annotation#Tips_from_the_expert)
+see also the [Tips from the expert](https://github.com/BgeeDB/expression-annotations/wiki/Annotation-Guidelines#tips-from-the-expert)
 
 
 
