@@ -1062,6 +1062,14 @@ _Keyword: uncharacterized histology_ : DO NOT CONSIDER the library, as this info
 * this link could be useful for strain normality [C.elegans strain](https://www.cbs.umn.edu/sites/default/files/public/downloads/wildstrains.txt)
 
 
+
+**Pig**
+
+
+Some authors use a pig specific terminology for naming the individuals, here a document to help understanding pig world
+https://www.montana.edu/extension/sanders/Pig%20Terminology.pdf
+
+
 ## Mapping BDGP terms to FBbt terms
 
 [http://insitu.fruitfly.org/cgi-bin/ex/insitu.pl](http://insitu.fruitfly.org/cgi-bin/ex/insitu.pl)
