@@ -1066,8 +1066,9 @@ _Keyword: uncharacterized histology_ : DO NOT CONSIDER the library, as this info
 **Pig**
 
 
-Some authors use a pig specific terminology for naming the individuals, here a document to help understanding pig world
+* Some authors use a pig specific terminology for naming the individuals, here a document to help understanding pig world
 https://www.montana.edu/extension/sanders/Pig%20Terminology.pdf
+* https://topigsnorsvin.com/products/, a ressource for boars and sows often used in experiments
 
 
 ## Mapping BDGP terms to FBbt terms
