@@ -404,6 +404,9 @@ Have a look at the wiki documentation (by Chris Mungall)
 
 This is a repository for the collection of species-specific stage ontologies, primarily for the developers of these ontologies. Uberon (Chris Mungall) and Bgee team are the main contributors.
 
+Some of the species-specific developmental stage ontologies have been developed by Bgee curators. The source of information for animal life span is supported by the literature and some other resources, such as [AnAge database](https://genomics.senescence.info/species/index.html).
+An interesting reference is also this article Nature (2024) '[_Universal prediction of vertebrate species age at maturity_](https://www.nature.com/articles/s42003-024-07046-z)' 
+
 All links are not necessary well registered:
 
 use [this link](http://www.obofoundry.org/ontology/zfa.html) for the last official Zebrafish anatomy and development ontology.
@@ -412,8 +415,7 @@ use [this link](https://code.google.com/p/xenopus-anatomy-ontology/source/browse
 
 For Worm developmental stage ontology see [here the ontology](https://raw.githubusercontent.com/draciti/Life-stage-obo/master/worm_development.obo) or here [the related wiki](http://wiki.wormbase.org/index.php/Life_Stage)
 
-Some of the species-specific developmental stage ontologies have been developed by Bgee curators. The source of information for animal life span is supported by the literature and some other resources, such as [AnAge database](https://genomics.senescence.info/species/index.html).
-An interesting reference is also this article Nature (2024) '[_Universal prediction of vertebrate species age at maturity_](https://www.nature.com/articles/s42003-024-07046-z)' 
+
 
 ### Where to find developmental ontologies information
 
