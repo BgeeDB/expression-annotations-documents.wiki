@@ -412,6 +412,8 @@ use [this link](https://code.google.com/p/xenopus-anatomy-ontology/source/browse
 
 For Worm developmental stage ontology see [here the ontology](https://raw.githubusercontent.com/draciti/Life-stage-obo/master/worm_development.obo) or here [the related wiki](http://wiki.wormbase.org/index.php/Life_Stage)
 
+Some of the species-specific developmental stage ontologies have been developed by Bgee curators. The source of information for animal life span is supported by the literature and some other resources, such as [AnAge database](https://genomics.senescence.info/species/index.html).
+An interesting reference is also this article Nature (2024) '[_Universal prediction of vertebrate species age at maturity_](https://www.nature.com/articles/s42003-024-07046-z)' 
 
 ### Where to find developmental ontologies information
 
@@ -419,9 +421,7 @@ ZFS developmental staging series [here](http://zfin.org/zf_info/zfbook/stages/)
 
 <span style="text-decoration:underline;">Miscellaneous</span>
 
-When there is no indication of a stage, write NA for infoStage and annotate with the root of the developmental ontologies( perfect match partial sampling)
-
-Note that 'full sampling' is not applied to 'stageBiologicalStatus'. 'Partial sampling' is used to highlight 'other' or 'missing child term', otherwise 'not documented' is applied to 'stageBiologicalStatus' by default.
+When there is no indication of a stage, write NA for infoStage and annotate with the root of the developmental ontologies (stageAnnotationStatus= other)
 
 If the experiment is a mix of different stages, it must be annotated with the stage that is higher in the ontology and includes the different stages. For example: a mouse experiment that mixes Theiler Stages 11 (neurula) and 15 (Embryonic age 9.5 dpc, during organogenesis) must be annotated with embryonic mouse stage (MmusDO:0000002)
 
