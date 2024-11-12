@@ -437,9 +437,9 @@ Note that currently 'root' of species specific developmental stages ontologies (
 
 **how to deal with age continuation**: the is some overlap between developmental stages (e.g. 4 weeks old = over 28 and under 35 days; 5 weeks old = over 35 and under 42 days). in these scenarios we round up (e.g. you sample is 35 days we annotate as 5 weeks old). generally, we treat the lower number as inclusive and the larger number as exclusive (4 week old stage is applicable when: 28 days <= age < 35 days).
 
-**28 years since birth** annotated with HsapDO:0000122 (28 years) is tagged perfect match (stageAnnotationStatus) and not documented (stageBiologicalStatus)
+**28 years since birth** annotated with HsapDO:0000122 (28 years) is tagged perfect match (stageAnnotationStatus)
 
-**21 and 29 and 51 and 55 years since birth** annotated with HsapDO:0000087 (adult stage) is tagged <span style="text-decoration:underline;">other</span> (stageAnnotationStatus) and <span style="text-decoration:underline;">partial sampling</span> (stageBiologicalStatus) (_other_ means here _missing parent_)
+**21 and 29 and 51 and 55 years since birth** annotated with HsapDO:0000087 (adult stage) is tagged <span style="text-decoration:underline;">other</span> (stageAnnotationStatus)
 
 
 #### How to annotate **human prenatal stages**
