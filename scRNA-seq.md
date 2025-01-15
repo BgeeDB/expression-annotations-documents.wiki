@@ -45,7 +45,7 @@ source:https://embryo.asu.edu/pages/green-fluorescent-protein
 * We may then accept transgenic strains with driver line such as the GAL4/UAS system;
 see this [picture](https://andreabrandlab.org/gal-4-system) of Drosophila usual cell staining protocol for cell isolation.
 
-> * We do not accept induction lines: CRE-inducible protocols that involve injection of inducers such as tamoxifen to activate reporter genes are rejected.
+> * We do not accept induction lines: CRE-inducible protocols that involve injection of inducers such as tamoxifen to activate reporter genes are rejected (these are called Cre**ERT2**).
 > * We do not accept cells from culture or cell lines. 
 
 
