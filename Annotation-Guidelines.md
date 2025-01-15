@@ -551,7 +551,7 @@ In some cases we had to make a choice whether including or not an experiment. He
 
 Note that depending on the data type (Affy, RNA-seq, scRNA-seq), these criteria are more or less stringently considered (Yes/No), due to data availability (RNA-seq data are rare on some model organisms).
 
-For GTEx RNAseq data, see [this document](https://docs.google.com/document/d/1IuNu3WGTSIhXnJffP_yo7lK2abSgxZQDPJgG1SYF5vI/edit) for cleaning process (for example, we excluded libraries from human with BMI greater than 35, that means, we excluded morbidly obese people but included 'normal' obese people)
+For GTEx RNAseq data, see [this document](https://docs.google.com/document/d/1IuNu3WGTSIhXnJffP_yo7lK2abSgxZQDPJgG1SYF5vI/edit) for cleaning process (for example, we excluded libraries from human with BMI greater than 35, that means, we excluded morbidly obese people but included 'normal' obese people. But nowadays, January 2025, we may consider revisiting GTEx samples, because recent definition of morbid obesity moves the limit to BMI greater than 40, see https://www.thelancet.com/journals/landia/article/PIIS2213-8587(24)00316-4/abstract.)
 
 
 <table>
@@ -566,7 +566,7 @@ For GTEx RNAseq data, see [this document](https://docs.google.com/document/d/1Iu
    </td>
   </tr>
   <tr>
-   <td>BMI (Body Mass Index) from 18.5 to 25<del> (or less than 30) </del> (or less than 35)
+   <td>BMI (Body Mass Index) from 18.5 to 25 <del>(or less than 30) </del> <del>(or less than 35)</del>(or less than 40, see recent definition of obesity https://www.thelancet.com/journals/landia/article/PIIS2213-8587(24)00316-4/abstract)
    </td>
    <td>Yes
    </td>
