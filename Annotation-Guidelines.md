@@ -390,7 +390,7 @@ ANiknejad 13:53, 5 February 2013 (UTC) cf MRR's mail 5th Feb, caution about mamm
 # Developmental stages annotation
 
 **We annotate using the species specific developmental ontologies that are hosted at
-https://github.com/obophenotype/developmental-stage-ontologies/tree/master/src**
+https://github.com/obophenotype/developmental-stage-ontologies/tree/master/src/ontology/components**
 
 
 
