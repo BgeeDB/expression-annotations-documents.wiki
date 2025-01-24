@@ -896,6 +896,8 @@ may process this information too.)
 
 Note that a 'subspecies' (as defined by NCBI Taxonomy ([https://www.ncbi.nlm.nih.gov/taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy))) is reported as strain, with the parent species being the 'speciesId'
 
+for future review: see [livestock breed ontology](https://bioportal.bioontology.org/ontologies/LBO?p=classes)
+
 We also used the literature to help define species-specific list of strains, here below the links to the resources we used as reference:
 
 For Human:
