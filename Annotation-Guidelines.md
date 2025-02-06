@@ -330,6 +330,7 @@ Do not annotate **kidney** samples with UBERON:0002113 kidney (unless there is n
 
 A sample of **skin** should be annotated with UBERON:0000014 zone of skin.
 
+A sample of **bronchoalveolar lavage fluid (BALF)** should be annotated with UBERON:0006538 respiratory system fluid/secretion.
 
 If infoOrgan=NA (missing info for the organ):
 
