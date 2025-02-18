@@ -328,7 +328,7 @@ Do not annotate **kidney** samples with UBERON:0002113 kidney (unless there is n
 
 **Breast** in human should be annotated as UBERON:0005200 thoracic mammary gland.
 
-A sample of **skin** should be annotated with UBERON:0000014 zone of skin.
+A sample of **skin** should be annotated with UBERON:0000014 zone of skin, but since 2022, more precise UBERON classes have been created, please check also https://github.com/obophenotype/uberon/issues/2358
 
 A sample of **bronchoalveolar lavage fluid (BALF)** should be annotated with UBERON:0006538 respiratory system fluid/secretion.
 
