@@ -895,7 +895,7 @@ Procedure: during annotation process, each strain in its original presentation i
 (It may occur that some genotypes are actually reported in the _strain_ column for old annotated expression data, because we introduced the _genotype_ column only when starting annotation of single-cell RNA-seq, see the dedicated wiki for scRNA-seq. The 'StrainMappingFile.xlsx'
 may process this information too.)
 
-Note that a 'subspecies' (as defined by NCBI Taxonomy ([https://www.ncbi.nlm.nih.gov/taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy))) is reported as strain, with the parent species being the 'speciesId'
+Some 'subspecies' (as defined by NCBI Taxonomy ([https://www.ncbi.nlm.nih.gov/taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy))) are reported as strain, with the parent species being the 'speciesId', but we decided (January 2025) to report the taxonID as provided by the authors, whatever this is a species or a sub-species; the pipeline will manage to process on the species genome, if no sub-species genome available.
 
 for future review: see [livestock breed ontology](https://bioportal.bioontology.org/ontologies/LBO?p=classes)
 
