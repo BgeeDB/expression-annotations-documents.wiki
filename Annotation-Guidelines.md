@@ -457,11 +457,6 @@ gestational age 9.6 (7.6 wpf = 53.2 days) -> HsapDv:0000028 Carnegie stage 21 (p
 * How do we annotate embryonic structures (placenta, umbilical cord...) regarding stage and sex? \
 See [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/14](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/14)
 
-For now we have reannotated with Uberon using embryonic stages and not adult as before, and the sex of the embryo if known.
-
-ANiknejad 13:14, 27 August 2013 (UTC) sounds like it is not the case for all samples in the 'affymetrixChip OK' sheet, when no information is given about the gestational time, the organ (placenta) is reported on the mother stage
-
-
 
 * How do we annotate when there's no information given about the stage but it's human volunteers or pregnant mice? Should it be automatically adult for human samples? Sexually mature for mice when pregnancy is mentioned? YES, sounds logical for pregnant organisms.
 
