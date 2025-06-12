@@ -451,11 +451,12 @@ Carnegie stages are given in days or weeks post-fertilization (precise developme
 
 gestational age 9.6 (7.6 wpf = 53.2 days) -> HsapDv:0000028 Carnegie stage 21 (pro)perty_value: start_dpf "53.0" xsd:float
 
+#### How to annotate developmental stage for **conceptus** UBERON:0004716
+
+We should annotate with the developmental stage (age) of the mother, because concepts does include parts of the mother. see [issue 14](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/14). This also applies to other embryonic structures (placenta, umbilical cord...). Additionally, the sex of the mother should be used in these scenarios. 
+
 
 **Questions to discuss and answer in the future**
-
-* How do we annotate embryonic structures (placenta, umbilical cord...) regarding stage and sex? \
-See [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/14](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/14)
 
 
 * How do we annotate when there's no information given about the stage but it's human volunteers or pregnant mice? Should it be automatically adult for human samples? Sexually mature for mice when pregnancy is mentioned? YES, sounds logical for pregnant organisms.
