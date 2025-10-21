@@ -335,11 +335,10 @@ A sample of **bronchoalveolar lavage fluid (BALF)** should be annotated with UBE
 If infoOrgan=NA (missing info for the organ):
 
 * and infoStage=NA (missing info for the stage), annotate to UBERON:0000468 ! multicellular organism
-* * before it was written: annotate the organ with UBERON:0000465 material anatomical entity (see [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/25]
-* * if unknown part of anatomical structure then we annotate with UBERON:0000465 material anatomical entity
-(https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/25)
 * and infoStage=adult, annotate the organ with UBERON:0007023 adult organism
 * and infoStage=embryo, annotate the organ with UBERON:0000922 embryo
+* if unknown part of anatomical structure OR a mixture of tissues of unknown stage then we annotate with UBERON:0000465 material anatomical entity
+(https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/25)
 
 Note that Uberon contains classes **specific for 'insect'**, please check before annotating FBbt anatomical structures, for example Drosophila adult head, to annotate with UBERON:6003007 insect adult head.
 
