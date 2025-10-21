@@ -335,7 +335,7 @@ A sample of **bronchoalveolar lavage fluid (BALF)** should be annotated with UBE
 If infoOrgan=NA (missing info for the organ):
 
 * and infoStage=NA (missing info for the stage), annotate to UBERON:0000468 ! multicellular organism
-* * before it was written: annotate the organ with UBERON:0000465 material anatomical entity (see [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/25]
+ * before it was written: annotate the organ with UBERON:0000465 material anatomical entity (see [https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/25]
 (https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/25)
 * and infoStage=adult, annotate the organ with UBERON:0007023 adult organism
 * and infoStage=embryo, annotate the organ with UBERON:0000922 embryo
