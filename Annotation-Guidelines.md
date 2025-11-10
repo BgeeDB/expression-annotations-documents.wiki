@@ -456,6 +456,11 @@ gestational age 9.6 (7.6 wpf = 53.2 days) -> HsapDv:0000028 Carnegie stage 21 (p
 #### How to annotate developmental stage for **conceptus** UBERON:0004716
 
 We should annotate with the developmental stage (age) of the mother, because concepts does include parts of the mother. see [issue 14](https://gitlab.sib.swiss/Bgee/expression-annotations/-/issues/14). This also applies to other embryonic structures (placenta, umbilical cord...). Additionally, the sex of the mother should be used in these scenarios. 
+* we do not annotate this way anymore
+* going forward, we will annotate a library based on the origin of the anatomical structure
+* for example: decidua basalis should be annotated based on mother, villous chorion should be annotated based on fetus
+* [this paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC9574638/) is a good overview of structures that come mostly or completely from the fetus
+* in the case of anatomical entity = placenta there is still some uncertainty because it is composed of both maternal and fetal tissues
 
 
 **Questions to discuss and answer in the future**
