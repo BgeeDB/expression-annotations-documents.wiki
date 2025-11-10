@@ -427,6 +427,7 @@ ZFS developmental staging series [here](http://zfin.org/zf_info/zfbook/stages/)
 <span style="text-decoration:underline;">Miscellaneous</span>
 
 When there is no indication of a stage, write NA for infoStage and annotate with the root of the developmental ontologies (stageAnnotationStatus= other)
+* root always maps to UBERON:0000104 (except for WBl ontology - see special cases below) 
 
 If the experiment is a mix of different stages, it must be annotated with the stage that is higher in the ontology and includes the different stages. For example: a mouse experiment that mixes Theiler Stages 11 (neurula) and 15 (Embryonic age 9.5 dpc, during organogenesis) must be annotated with embryonic mouse stage (MmusDO:0000002)
 
@@ -437,6 +438,7 @@ Be careful, same names in different ontologies do not cover same period of time.
 #### _**Special cases**_
 
 Note that currently 'root' of species specific developmental stages ontologies (named 'xxx life cycle') are mapped to UBERON:0000104 life cycle, but there is an exception with WBls where Wbls:0000002 (Name: all stages Ce) is mapped to UBERON:0000105 life cycle stage, so in case there is no information about C.elegans stages, please annotate directly with UBERON:0000104 life cycle
+* note that when annotating using the root in all other dev stage ontologies, the term that maps to UBERON:0000104 should be used
 
 **how to deal with age continuation**: the is some overlap between developmental stages (e.g. 4 weeks old = over 28 and under 35 days; 5 weeks old = over 35 and under 42 days). in these scenarios we round up (e.g. you sample is 35 days we annotate as 5 weeks old). generally, we treat the lower number as inclusive and the larger number as exclusive (4 week old stage is applicable when: 28 days <= age < 35 days).
 
