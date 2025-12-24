@@ -322,7 +322,7 @@ When part of an organ was not included in the sample (brain without cerebellum f
 
 We annotate **unfertilized egg** with CL:0000025 egg cell.
 
-Do not annotate **kidney** samples with UBERON:0002113 kidney (unless there is no indication of developmental stage and so there is no way to know which type of kidney it is). Annotate with UBERON:0002120 pronephros, UBERON:0000080 mesonephros or UBERON:0000081 metanephros. This is also valid for all kidney substructures (do NOT annotate with UBERON:0000074 renal glomerulus but with UBERON:0005325 mesonephric glomerulus unless there is no indication of developmental stage). Annotate a mammalian adult kidney with UBERON:0000082 adult mammalian kidney.
+Do not annotate **kidney** samples with UBERON:0002113 kidney (unless there is no indication of developmental stage and so there is no way to know which type of kidney it is). Annotate with UBERON:0002120 pronephros, UBERON:0000080 mesonephros or UBERON:0000081 metanephros. This is also valid for all kidney substructures (do NOT annotate with UBERON:0000074 renal glomerulus but with UBERON:0005325 mesonephric glomerulus unless there is no indication of developmental stage). Annotate a mammalian adult kidney with UBERON:0000082 adult mammalian kidney. adult kidney substructures should be annotated with child terms of metanephros (at least in mammals).
 
 **Muscle** should be annotated with UBERON:0002385 muscle tissue. **Skeletal muscle** should be annotated with UBERON:0001134 skeletal muscle tissue. Uberon has several closely related terms: UBERON:0003663 hindlimb muscle, UBERON:0001383 muscle of leg, UBERON:0003270 skeletal muscle of leg... and there might be more. Be careful to choose the term that fits best.
 
