@@ -464,6 +464,18 @@ We should annotate with the developmental stage (age) of the mother, because con
 * [this paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC9574638/) is a good overview of structures that come mostly or completely from the fetus
 * in the case of anatomical entity = placenta there is still some uncertainty because it is composed of both maternal and fetal tissues
 
+#### Annotation of new species without species-specific developemental stage ontologies
+
+The ongoing Bgee 1K project (as of 2026) aims to populate bgee.org with expression data for 1,000 species. 
+
+Achieving this “moonshot” requires the annotation of numerous new species for which no species-specific developmental stage ontology exists. In such cases, annotations are performed using UBERON metasta­ges rather than creating new developmental stage ontologies.
+
+While this approach enables rapid integration of new species, it also introduces challenges. In particular, for certain annotations, defining precise temporal boundaries between developmental stages can be difficult due to differences in species-specific developmental timing and the relatively broad definition of UBERON metasta­ges.
+
+This [text](https://unils-my.sharepoint.com/:w:/g/personal/anne_niknejad_unil_ch/IQADGO7zI7wSS5jpGttkv1ULAT7cCPsW7l8AyAVx8yLpCBQ?e=dcnp1s) reports and justifies the annotation decisions taken for the turquoise killifish (Nothobranchius furzeri), NCBI Taxonomy ID: 105023, with a focus on how developmental stages were mapped to UBERON metasta­ges and how ambiguities in temporal limits were addressed.
+
+ 
+
 
 **Questions to discuss and answer in the future**
 
