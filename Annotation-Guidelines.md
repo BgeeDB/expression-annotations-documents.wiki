@@ -989,6 +989,12 @@ Rabbit:
 
 # Miscellaneous
 
+## Contact external curators/experts
+
+### invertebrates
+
+https://www.amnh.org/research/invertebrate-zoology/staff
+
 ## Annotating other data types
 
 ## EST data
